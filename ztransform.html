@@ -1,0 +1,430 @@
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-46J5242489"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-46J5242489');
+</script>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>z-Transform Explorer · EE3015</title>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1b2939;background:#f4f7fb}*{box-sizing:border-box}body{margin:0}header{background:#13283f;color:white;padding:29px max(20px,calc((100vw - 1100px)/2)) 24px}header h1{font-size:clamp(25px,3.2vw,36px);letter-spacing:-.8px;margin:4px 0 8px}header p{color:#c5d4e3;margin:0;font-size:15px}.kicker{font-size:12px;color:#80d3ff;letter-spacing:2px;font-weight:800}main{max-width:1100px;margin:0 auto;padding:24px 20px 50px}button{font:inherit;cursor:pointer}.panel{background:#fff;border:1px solid #e0e8f0;border-radius:16px;box-shadow:0 4px 18px #223c5710;padding:24px;margin-bottom:18px}h2{font-size:23px;letter-spacing:-.4px;margin:0 0 8px}h3{font-size:16px;margin:0 0 12px}.subtitle{color:#52677c;font-size:14px;line-height:1.6;margin:0 0 20px}.equation{text-align:center;font-size:clamp(14px,1.9vw,18px);background:#f2f7fc;border-radius:10px;padding:14px 8px;margin-bottom:12px;overflow-x:auto}.equation.left{text-align:left;padding:12px 16px;line-height:2.1}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:8px}.sectionlabel{font-size:12px;font-weight:800;letter-spacing:1.5px;color:#6a7c8c;margin:4px 0 8px}.pillrow{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.pill{padding:7px 11px;border:1px solid #cddceb;background:#fff;border-radius:8px;color:#365069;font-size:13.5px}.pill:hover{background:#f5faff}.pill.selected{background:#e7f3ff;border-color:#1474af;color:#085e99;font-weight:750}.chip{padding:5px 9px;border:1px solid #b7d6e8;background:#f5fbff;border-radius:7px;color:#1a5276;font-size:12.5px}.chip:hover{background:#e3f1fb}.chip.warn{border-color:#e7b9a6;background:#fff6f2;color:#9a3412}.sigbox{border:1px solid #e0e7ef;border-left:4px solid var(--c);border-radius:11px;padding:15px 16px 8px;min-width:0;margin-bottom:14px}.sigbox h3{color:var(--c)}.field{margin-bottom:10px}.field label{display:block;font-size:13px;font-weight:650;color:#344a60;margin-bottom:5px}.ybox{display:flex;gap:8px;align-items:stretch;margin-bottom:8px}.ybox .lhs{display:flex;align-items:center;justify-content:flex-end;min-width:66px;font:600 15px Georgia,serif;font-style:italic;color:#344a60;white-space:nowrap}.ybox input{flex:1;min-width:0;border:1px solid #cdd6e4;border-radius:8px;padding:8px 10px;font:14px ui-monospace,SFMono-Regular,Consolas,monospace}.ybox input:focus{outline:none;border-color:#1467a8}.ybox input.short{flex:0 0 70px}.apply{border:0;color:white;background:#13836f;font-weight:750;border-radius:9px;padding:8px 16px}.apply:hover{background:#0f6b5a}.apply.blue{background:#1467a8}.apply.blue:hover{background:#0f5487}.hint{font-size:12px;color:#6a7c8c;line-height:1.5;margin:4px 0 10px}.error{display:none;color:#b91c1c;background:#fff1f2;border-radius:8px;font-size:13px;padding:9px 11px;margin:4px 0 10px}.status{background:#f4f8fd;border:1px solid #dbe6f2;border-radius:9px;padding:9px 12px;font-size:13px;color:#29445f;line-height:1.7;margin-top:14px;font-variant-numeric:tabular-nums}.verdict{font-size:13.5px;line-height:1.75;color:#29445f}.verdict b{color:#1b2939}.yes{color:#0f6b5a;font-weight:700}.no{color:#b45309;font-weight:700}.toolbar{display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center;margin-top:14px}.toolbar .pillrow{margin:0}.toolbar .sectionlabel{margin:0}.check{font-size:13px;color:#344a60;display:flex;gap:6px;align-items:center}.vizbox{border:1px solid #e0e7ef;border-radius:11px;padding:13px;background:white;min-width:0;margin-top:14px}.vizbox h3{margin-bottom:4px}.vizbox .small{font-size:12px;color:#6a7c8c;line-height:1.5;margin-bottom:8px}canvas{display:block;width:100%;height:220px}canvas.zplane{height:auto;aspect-ratio:1/1;max-width:470px;margin:0 auto;touch-action:none;cursor:default}.spec canvas{cursor:crosshair}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:14px}.legend{font-size:12px;color:#597085;margin:7px 0 0;display:flex;gap:14px;flex-wrap:wrap}.dot{display:inline-block;width:9px;height:9px;background:var(--c);border-radius:9px;margin-right:4px}.solid{display:inline-block;width:18px;height:0;border-top:3px solid var(--c);vertical-align:middle;margin-right:4px}.mk{font-weight:800;color:var(--c);margin-right:3px}.swatch{display:inline-block;width:14px;height:10px;background:#13836f24;border:1px dashed #13836f;vertical-align:middle;margin-right:4px}.readout{font-size:12.5px;color:#36506a;background:#f7f9fc;border-radius:8px;padding:8px 11px;margin-top:10px;min-height:34px;font-variant-numeric:tabular-nums;line-height:1.6}.question{background:#fff9e9;border:1px solid #f4e3ba;border-radius:12px;padding:17px 19px;margin-top:14px}.question strong{font-size:14px;color:#795311}.question p{margin:7px 0 11px;font-size:14px;line-height:1.55}.question .load{border:1px solid #e3c98a;background:#fff;border-radius:7px;padding:4px 9px;font-size:12px;color:#795311;margin-left:6px}details{font-size:14px;color:#4b5f71}details summary{color:#0e689c;font-weight:700;cursor:pointer}details p{line-height:1.6;margin-bottom:0}footer{text-align:center;color:#6a7d8b;font-size:12px;margin-top:25px}.hidden{display:none!important}@media(max-width:860px){.layout,.twocol{grid-template-columns:1fr}.panel{padding:17px}main{padding:18px 12px 40px}canvas{height:200px}}
+</style>
+<style>.site-nav{box-sizing:border-box;display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:12px max(20px,calc((100vw - 1160px)/2));background:#13283f;color:white;font:14px Inter,system-ui,sans-serif}.site-nav a{color:#dbeafe!important;text-decoration:none!important;margin-right:17px}.site-nav a:hover{text-decoration:underline!important}.site-nav .site-brand{font-weight:750;color:white!important;font-size:16px}.site-nav div{display:flex;flex-wrap:wrap;gap:0}</style></head>
+<body><nav class="site-nav" aria-label="Site navigation"><a class="site-brand" href="index.html">∿ Fourier Learning Lab</a><div><a href="index.html">Home</a><a href="explorer.html">Series Explorer</a><a href="sound-lab.html">Sound Lab</a><a href="convolution.html">Convolution</a><a href="filtering.html">Filter Lab</a><a href="draw.html">Draw a Signal</a><a href="properties.html">FS Properties</a><a href="ctft.html">CTFT</a><a href="dtft.html">DTFT</a><a href="sampling.html">Sampling</a><a href="ztransform.html" aria-current="page">z-Transform</a><a href="practice.html">Practice</a></div></nav>
+<header><div class="kicker">EE3015 · SIGNALS &amp; SYSTEMS</div><h1>The z-Transform</h1><p>Place poles and zeros, choose a region of convergence, and see the sequence, the system and the frequency response that go with them.</p></header>
+<main>
+<section class="panel">
+<h2>z-Transform Explorer</h2>
+<p class="subtitle">The z-transform replaces e<sup>jω</sup> in the DTFT by any complex number z = re<sup>jω</sup>. On the circle of radius r it is the DTFT of x[n]r<sup>−n</sup>, so it can exist even when the DTFT does not. A rational X(z) is described by its poles, its zeros and a gain. The same algebraic X(z) belongs to <b>different sequences</b>, one for each possible region of convergence (ROC).</p>
+<div class="equation">\( X(z)=\displaystyle\sum_{n=-\infty}^{\infty} x[n]\,z^{-n},\qquad X(z)=G\,z^{-d}\,\dfrac{\prod_k\big(1-z_k z^{-1}\big)}{\prod_k\big(1-p_k z^{-1}\big)} \)</div>
+<div class="layout">
+<div class="vizbox" style="margin-top:0"><h3>z-plane</h3><div class="small">Drag a pole (×) or a zero (○). Points snap to the unit circle and, for conjugate pairs, to the real axis. Click a point and press Delete to remove it. Hover near the unit circle to see the frequency response built from vectors.</div>
+<canvas id="cZ" class="zplane" aria-label="Pole-zero plot in the z-plane"></canvas>
+<div class="legend"><span><span class="mk" style="--c:#c2410c">×</span>pole</span><span><span class="mk" style="--c:#2563eb">○</span>zero</span><span><span class="swatch"></span>ROC</span><span><span class="solid" style="--c:#94a3b8"></span>unit circle |z| = 1</span></div>
+<div class="toolbar"><label class="check"><input type="checkbox" id="realMode" checked> real x[n] (conjugate pairs)</label><label class="check"><input type="checkbox" id="shade"> shade |X(z)|</label></div>
+<div class="toolbar"><button class="chip" id="addP">+ pole</button><button class="chip" id="addPP">+ pole pair</button><button class="chip" id="addZ">+ zero</button><button class="chip" id="addZZ">+ zero pair</button><button class="chip warn" id="delSel">remove selected</button></div>
+</div>
+<div>
+<div class="sigbox" style="--c:#13836f"><h3>X(z)</h3>
+<div class="sectionlabel">EXAMPLES</div><div class="pillrow" id="presets"></div>
+<div class="ybox"><span class="lhs">poles</span><input id="pText" spellcheck="false" autocomplete="off" aria-label="Poles"></div>
+<div class="ybox"><span class="lhs">zeros</span><input id="zText" spellcheck="false" autocomplete="off" aria-label="Zeros"></div>
+<div class="ybox"><span class="lhs">G</span><input id="gText" class="short" spellcheck="false" autocomplete="off" aria-label="Gain"><span class="lhs" style="min-width:0">d</span><input id="dText" class="short" spellcheck="false" autocomplete="off" aria-label="Delay d"><button class="apply" id="applyPZ">Apply</button></div>
+<div class="hint">Separate values by commas. Complex values: <code>0.9 e^(j pi/4)</code> or <code>0.5+0.5j</code>; with "real x[n]" on, enter each complex value once and its conjugate is added. d is the power in z<sup>−d</sup> (a delay by d samples).</div>
+<div class="error" id="errPZ" role="alert"></div>
+<div class="sectionlabel">OR TYPE THE COEFFICIENTS (POWERS OF z<sup>−1</sup>)</div>
+<div class="ybox"><span class="lhs">b</span><input id="bText" spellcheck="false" autocomplete="off" aria-label="Numerator coefficients"></div>
+<div class="ybox"><span class="lhs">a</span><input id="aText" spellcheck="false" autocomplete="off" aria-label="Denominator coefficients"><button class="apply blue" id="applyBA">Apply</button></div>
+<div class="hint">X(z) = (b₀ + b₁z<sup>−1</sup> + b₂z<sup>−2</sup> + …) / (a₀ + a₁z<sup>−1</sup> + …). For example b = <code>1, -1</code> and a = <code>1, 0, -1/4</code> give (1 − z<sup>−1</sup>)/(1 − ¼z<sup>−2</sup>).</div>
+<div class="error" id="errBA" role="alert"></div>
+</div>
+<div class="sigbox" style="--c:#1467a8"><h3>Region of convergence</h3>
+<div class="pillrow" id="rocPills"></div>
+<div class="verdict" id="verdict"></div>
+</div>
+</div>
+</div>
+<div class="equation left" id="xzTex"></div>
+<div class="vizbox"><h3>The sequence for this ROC: inverse z-transform</h3><div class="small" id="xSub"></div>
+<div class="equation left" id="xnTex"></div>
+<canvas id="cTime" aria-label="x[n]"></canvas><div class="legend" id="legTime"></div></div>
+<div class="toolbar"><span class="sectionlabel">MAGNITUDE</span><div class="pillrow" id="magPills"><button class="pill" data-mag="lin">linear</button><button class="pill" data-mag="db">dB</button></div></div>
+<div class="twocol spec">
+<div class="vizbox"><h3>Magnitude |X(e<sup>jω</sup>)|</h3><div class="small">X(z) on the unit circle z = e<sup>jω</sup>. It exists only when the ROC contains the unit circle.</div><canvas id="cMag" aria-label="Magnitude of the frequency response"></canvas></div>
+<div class="vizbox"><h3>Phase ∠X(e<sup>jω</sup>) (units of π)</h3><div class="small">Drawn only where the magnitude is at least 1% of its peak.</div><canvas id="cPh" aria-label="Phase of the frequency response"></canvas></div>
+</div>
+<div class="readout" id="readout"></div>
+<div class="status" id="stats"></div>
+<div id="questions"></div>
+</section>
+<footer>Standalone interactive teaching demo · the inverse z-transform is computed by partial fractions (repeated poles included), and X(e<sup>jω</sup>) directly from the poles, zeros and gain.</footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const TAU=2*Math.PI,COL={pole:'#c2410c',zero:'#2563eb',x:'#2563eb',xi:'#e07a30',mag:'#008b75',roc:'#13836f'};
+const fmt=(v,d=3)=>{if(!isFinite(v))return '—';if(Math.abs(v)<5e-4)return '0';const r=+v.toPrecision(d);return (Object.is(r,-0)?0:r).toString()};
+const mfmt=(v,d=3)=>fmt(v,d).replace('-','−');
+const phfmt=v=>{const r=fmt(v);return r==='0'?'0':r==='1'?'π':r==='-1'?'−π':r.replace('-','−')+'π'};
+const cfmt=([re,im],d=3)=>{const r=fmt(re,d),i=fmt(Math.abs(im),d);if(i==='0')return r.replace('-','−');if(r==='0')return (im<0?'−':'')+(i==='1'?'':i)+'j';return `${r.replace('-','−')} ${im<0?'−':'+'} ${i}j`};
+
+// ===== MATH START =====
+// ---------- complex arithmetic ----------
+const cadd=(a,b)=>[a[0]+b[0],a[1]+b[1]],csub=(a,b)=>[a[0]-b[0],a[1]-b[1]],cneg=a=>[-a[0],-a[1]],cconj=a=>[a[0],-a[1]];
+const cmul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]];
+const cdiv=(a,b)=>{const q=b[0]*b[0]+b[1]*b[1];if(q===0)throw Error('Division by zero');return [(a[0]*b[0]+a[1]*b[1])/q,(a[1]*b[0]-a[0]*b[1])/q]};
+const cabs=a=>Math.hypot(a[0],a[1]),cscale=(a,s)=>[a[0]*s,a[1]*s];
+const cexp=a=>{const m=Math.exp(a[0]);return [m*Math.cos(a[1]),m*Math.sin(a[1])]};
+const clog=a=>{if(a[0]===0&&a[1]===0)throw Error('log(0) is undefined');return [Math.log(Math.hypot(a[0],a[1])),Math.atan2(a[1],a[0])]};
+function cpow(a,b){if(Math.abs(b[1])<1e-15&&Number.isInteger(b[0])&&Math.abs(b[0])<=512){let r=[1,0];for(let i=0;i<Math.abs(b[0]);i++)r=cmul(r,a);return b[0]<0?cdiv([1,0],r):r}
+ if(a[0]===0&&a[1]===0)return [0,0];return cexp(cmul(b,clog(a)))}
+const re1=f=>a=>[f(a[0]),0];
+const FUNCS={
+ sin:a=>[Math.sin(a[0])*Math.cosh(a[1]),Math.cos(a[0])*Math.sinh(a[1])],
+ cos:a=>[Math.cos(a[0])*Math.cosh(a[1]),-Math.sin(a[0])*Math.sinh(a[1])],
+ tan:a=>cdiv(FUNCS.sin(a),FUNCS.cos(a)),exp:cexp,log:clog,sqrt:a=>cpow(a,[.5,0]),
+ abs:a=>[Math.hypot(a[0],a[1]),0],conj:a=>[a[0],-a[1]],real:a=>[a[0],0],imag:a=>[a[1],0],angle:a=>[Math.atan2(a[1],a[0]),0]};
+const CONST={pi:[Math.PI,0],e:[Math.E,0],j:[0,1],i:[0,1]};
+
+// ---------- expression parser for numbers (no eval) ----------
+function tokenize(s){const toks=[],re=/\s*(?:(\d+\.?\d*(?:[eE][+-]?\d+)?|\.\d+(?:[eE][+-]?\d+)?)|([A-Za-z_][A-Za-z_0-9]*)|(\*\*|[-+*/^()]))/y;let m;
+ s=s.replace(/π/g,' pi ').replace(/−/g,'-').replace(/\b([ji])(?=[\d.]|pi\b)/g,'$1 ');
+ while(re.lastIndex<s.length){const at=re.lastIndex;m=re.exec(s);if(!m){if(/^\s*$/.test(s.slice(at)))break;throw Error(`Unexpected character "${s.slice(at).trim()[0]}"`)}
+  if(m[1]!==undefined)toks.push({type:'num',n:parseFloat(m[1]),v:m[1]});
+  else if(m[2]!==undefined)toks.push({type:'id',v:m[2]});
+  else toks.push({type:'op',v:m[3]==='**'?'^':m[3]})}
+ return toks}
+function parseNumber(src){const toks=tokenize(String(src));if(!toks.length)throw Error('Empty entry');let p=0;
+ const peek=()=>toks[p],next=()=>toks[p++],isOp=(t,...v)=>t&&t.type==='op'&&v.includes(t.v);
+ const expect=v=>{const t=next();if(!t||t.v!==v)throw Error(`Expected "${v}"`)};
+ function add(){let a=mul();for(;;){const t=peek();if(!isOp(t,'+','-'))return a;next();const b=mul();a=t.v==='+'?cadd(a,b):csub(a,b)}}
+ function mul(){let a=unary();for(;;){const t=peek();
+  if(isOp(t,'*','/')){next();const b=unary();a=t.v==='*'?cmul(a,b):cdiv(a,b)}
+  else if(t&&(t.type==='num'||t.type==='id'||isOp(t,'('))){a=cmul(a,unary())}
+  else return a}}
+ function unary(){const t=peek();if(isOp(t,'-','+')){next();const a=unary();return t.v==='-'?cneg(a):a}return power()}
+ function power(){const b=primary();if(isOp(peek(),'^')){next();return cpow(b,unary())}return b}
+ function primary(){const t=next();if(!t)throw Error('The entry ended unexpectedly');
+  if(t.type==='num')return [t.n,0];
+  if(isOp(t,'(')){const a=add();expect(')');return a}
+  if(t.type==='id'){if(FUNCS[t.v]){expect('(');const a=add();expect(')');return FUNCS[t.v](a)}if(CONST[t.v])return CONST[t.v];throw Error(`Unknown name "${t.v}"`)}
+  throw Error(`Unexpected "${t.v}"`)}
+ const v=add();if(p<toks.length)throw Error(`Unexpected "${toks[p].v}"`);if(!isFinite(v[0])||!isFinite(v[1]))throw Error('Not a finite number');return v}
+function parseList(s){const out=[];let depth=0,cur='';for(const ch of String(s)){if(ch==='(')depth++;if(ch===')')depth--;if((ch===','||ch===';')&&depth===0){out.push(cur);cur=''}else cur+=ch}out.push(cur);
+ return out.map(t=>t.trim()).filter(t=>t.length).map(t=>{try{return parseNumber(t)}catch(e){throw Error(`"${t}": ${e.message}`)}})}
+
+// ---------- polynomials in w = z^{-1}, ascending coefficients ----------
+function polyMul(a,b){const c=Array.from({length:a.length+b.length-1},()=>[0,0]);for(let i=0;i<a.length;i++)for(let k=0;k<b.length;k++)c[i+k]=cadd(c[i+k],cmul(a[i],b[k]));return c}
+function polyFromRoots(rs){let c=[[1,0]];for(const r of rs)c=polyMul(c,[[1,0],cneg(r)]);return c}
+function trim(c){const m=Math.max(...c.map(cabs),1e-300);let n=c.length;while(n>1&&cabs(c[n-1])<1e-12*m)n--;return c.slice(0,n)}
+function polyDiv(B,A){const dB=B.length-1,dA=A.length-1,r=B.map(v=>v.slice()),q=Array.from({length:dB-dA+1},()=>[0,0]);
+ for(let k=dB-dA;k>=0;k--){const c=cdiv(r[k+dA],A[dA]);q[k]=c;for(let i=0;i<=dA;i++)r[k+i]=csub(r[k+i],cmul(c,A[i]))}return{q,r:r.slice(0,dA)}}
+function cluster(ps,tol=1e-6){const g=[];for(const p of ps){const h=g.find(G=>cabs(csub(G.p,p))<tol*Math.max(1,cabs(p)));if(h){h.sum=cadd(h.sum,p);h.m++;h.p=cscale(h.sum,1/h.m)}else g.push({p,sum:p,m:1})}return g.map(({p,m})=>({p,m}))}
+function solve(M,b){const n=b.length,A=M.map((row,i)=>[...row.map(v=>v.slice()),b[i].slice()]);
+ for(let c=0;c<n;c++){let piv=c;for(let r=c+1;r<n;r++)if(cabs(A[r][c])>cabs(A[piv][c]))piv=r;[A[c],A[piv]]=[A[piv],A[c]];if(cabs(A[c][c])<1e-14)throw Error('Singular system');
+  for(let r=0;r<n;r++){if(r===c)continue;const f=cdiv(A[r][c],A[c][c]);if(f[0]===0&&f[1]===0)continue;for(let k=c;k<=n;k++)A[r][k]=csub(A[r][k],cmul(f,A[c][k]))}}
+ return A.map((row,i)=>cdiv(row[n],row[i]))}
+// C(m+i-1, i-1) as a polynomial in m (valid for negative m too)
+function binom(m,i){let v=1;for(let t=1;t<i;t++)v*=(m+t)/t;return v}
+// roots of c[0] z^n + c[1] z^(n-1) + ... + c[n] (Durand-Kerner, then Newton polishing)
+function polyRoots(c){c=c.slice();const zeros=[];while(c.length>1&&cabs(c[c.length-1])<1e-14*Math.max(...c.map(cabs))){c.pop();zeros.push([0,0])}
+ const n=c.length-1;if(n<1)return zeros;const a=c.map(v=>cdiv(v,c[0]));
+ const ev=x=>{let v=[1,0];for(let i=1;i<=n;i++)v=cadd(cmul(v,x),a[i]);return v};
+ const R=1+Math.max(...a.slice(1).map(cabs));let z=Array.from({length:n},(_,k)=>cscale(cexp([0,TAU*k/n+.4]),.8*R));
+ for(let it=0;it<3000;it++){let dmax=0;for(let i=0;i<n;i++){let den=[1,0];for(let j=0;j<n;j++)if(j!==i)den=cmul(den,csub(z[i],z[j]));if(cabs(den)===0)den=[1e-12,0];const st=cdiv(ev(z[i]),den);z[i]=csub(z[i],st);dmax=Math.max(dmax,cabs(st))}if(dmax<1e-15)break}
+ // a root of multiplicity m is a simple root of the (m-1)th derivative: polish the cluster mean there with Newton's method
+ const g=cluster(z,1e-4);return g.flatMap(({p,m})=>{let d=a.slice();for(let k=1;k<m;k++)d=d.slice(0,-1).map((v,i)=>cscale(v,d.length-1-i));
+  const dd=d.slice(0,-1).map((v,i)=>cscale(v,d.length-1-i)),ev2=(c,x)=>c.reduce((s,v)=>cadd(cmul(s,x),v),[0,0]);let x=p;
+  for(let it=0;it<30&&dd.length;it++){const den=ev2(dd,x);if(cabs(den)<1e-300)break;const st=cdiv(ev2(d,x),den);x=csub(x,st);if(cabs(st)<1e-16*Math.max(1,cabs(x)))break}
+  return Array(m).fill(x)}).concat(zeros)}
+const nice=v=>{const r=Math.round(v*1e6)/1e6;return Math.abs(v-r)<1e-7?r:v};
+const niceC=z=>[nice(z[0]),nice(z[1])];
+
+// model = {G:[re,im], d:int, poles:[c], zeros:[c]}  (full lists, conjugates included)
+function analyze(M){
+ const P=M.poles.filter(p=>cabs(p)>1e-12),Z=M.zeros.filter(z=>cabs(z)>1e-12);
+ const rads=[];for(const p of P){const r=cabs(p);if(!rads.some(q=>Math.abs(q-r)<1e-6*Math.max(1,r)))rads.push(r)}rads.sort((a,b)=>a-b);
+ const rocs=[];for(let j=0;j<=rads.length;j++)rocs.push({inner:j?rads[j-1]:0,outer:j<rads.length?rads[j]:Infinity});
+ const cl=cluster(P);let A=[[1,0]];for(const {p,m} of cl)for(let t=0;t<m;t++)A=polyMul(A,[[1,0],cneg(p)]);
+ const B=trim(polyFromRoots(Z));let q=[],r=B;if(B.length>=A.length){const dv=polyDiv(B,A);q=dv.q;r=dv.r}
+ const N=A.length-1,basis=[],idx=[];
+ for(let k=0;k<cl.length;k++)for(let i=1;i<=cl[k].m;i++){let poly=[[1,0]];for(let j=0;j<cl.length;j++){const e=j===k?cl[j].m-i:cl[j].m;for(let t=0;t<e;t++)poly=polyMul(poly,[[1,0],cneg(cl[j].p)])}basis.push(poly);idx.push([k,i])}
+ let coef=[];if(N>0){const Mx=[];for(let row=0;row<N;row++)Mx.push(basis.map(bp=>bp[row]||[0,0]));coef=solve(Mx,Array.from({length:N},(_,row)=>r[row]||[0,0]))}
+ const terms=idx.map(([k,i],t)=>({p:cl[k].p,i,A:cmul(M.G,coef[t])}));
+ const nOrigin=M.poles.length-M.zeros.length-M.d;            // X(z) = G z^{-d} z^{N-M} prod(z-z_k)/prod(z-p_k)
+ return{P,Z,rads,rocs,q:q.map(v=>cmul(M.G,v)),terms,A,B,cl,nOrigin}}
+const isRight=(t,roc)=>cabs(t.p)<=roc.inner*(1+1e-6)+1e-12;
+function xAt(an,roc,d,n){const m=n-d;let v=[0,0];if(m>=0&&m<an.q.length)v=cadd(v,an.q[m]);
+ for(const t of an.terms){if(isRight(t,roc)){if(m>=0)v=cadd(v,cscale(cmul(t.A,cpow(t.p,[m,0])),binom(m,t.i)))}else if(m<=-1)v=csub(v,cscale(cmul(t.A,cpow(t.p,[m,0])),binom(m,t.i)))}
+ return v}
+function Xz(M,z){let v=cmul(M.G,cpow(z,[-M.d,0]));const zi=cdiv([1,0],z);for(const q of M.zeros)v=cmul(v,csub([1,0],cmul(q,zi)));for(const p of M.poles)v=cdiv(v,csub([1,0],cmul(p,zi)));return v}
+// ===== MATH END =====
+
+// ---------- state ----------
+const pairOf=(r,th)=>({re:nice(r*Math.cos(th)),im:nice(r*Math.sin(th)),pair:true}),realOf=v=>({re:v,im:0,pair:false});
+const PRE={
+ exp:{name:'aⁿu[n]',p:[realOf(.8)],z:[],G:1,roc:0},
+ two:{name:'Poles ½ and 2',p:[realOf(.5),realOf(2)],z:[],G:1,roc:1},
+ res:{name:'Resonator',p:[pairOf(.9,Math.PI/4)],z:[],G:1,roc:0},
+ notch:{name:'Notch',p:[pairOf(.95,Math.PI/2)],z:[pairOf(1,Math.PI/2)],G:1,roc:0},
+ dbl:{name:'Double pole',p:[realOf(.5),realOf(.5)],z:[],G:1,roc:0},
+ allpass:{name:'All-pass',p:[realOf(.6)],z:[realOf(nice(1/.6))],G:.6,roc:0},
+ fir:{name:'5-point average',p:[],z:[pairOf(1,TAU/5),pairOf(1,2*TAU/5)],G:.2,roc:0},
+ grow:{name:'Pole at 1.2',p:[realOf(1.2)],z:[],G:1,roc:0}};
+const state={real:true,items:{p:[],z:[]},G:[1,0],d:0,roc:0,mag:'lin',shade:false,hover:null,sel:null,preset:'exp',zR:1.6,M:null,an:null,hits:[]};
+const expand=items=>items.flatMap(it=>it.pair?[[it.re,it.im],[it.re,-it.im]]:[[it.re,it.im]]);
+const model=()=>({G:state.G,d:state.d,poles:expand(state.items.p),zeros:expand(state.items.z)});
+function loadPreset(k){const P=PRE[k];state.preset=k;state.items={p:P.p.map(o=>({...o})),z:P.z.map(o=>({...o}))};state.G=[P.G,0];state.d=0;state.roc=P.roc;state.sel=null;state.hover=null;
+ if(!state.real){state.items.p=toSingles(state.items.p);state.items.z=toSingles(state.items.z)}}
+const toSingles=items=>expand(items).map(([re,im])=>({re,im,pair:false}));
+// group complex roots into conjugate pairs; returns null when the list is not conjugate-symmetric
+function toPairs(roots){const rs=roots.map(niceC),used=rs.map(()=>false),out=[];
+ for(let i=0;i<rs.length;i++){if(used[i])continue;const [a,b]=rs[i];used[i]=true;if(Math.abs(b)<1e-7*Math.max(1,Math.abs(a))){out.push({re:a,im:0,pair:false});continue}
+  let k=-1;for(let j=0;j<rs.length;j++)if(!used[j]&&Math.abs(rs[j][0]-a)<1e-6*Math.max(1,Math.abs(a))&&Math.abs(rs[j][1]+b)<1e-6*Math.max(1,Math.abs(b))){k=j;break}
+  if(k<0)return null;used[k]=true;out.push({re:a,im:Math.abs(b),pair:true})}
+ return out}
+
+// pair complex values with their conjugates; a complex value without a partner becomes a pair too
+function pairUp(roots){const rs=roots.map(niceC),used=rs.map(()=>false),out=[];
+ rs.forEach(([a,b],i)=>{if(used[i])return;used[i]=true;if(Math.abs(b)<1e-9){out.push(realOf(a));return}
+  const j=rs.findIndex(([c,d],k)=>!used[k]&&Math.abs(c-a)<1e-6*Math.max(1,Math.abs(a))&&Math.abs(d+b)<1e-6*Math.max(1,Math.abs(b)));if(j>=0)used[j]=true;out.push({re:a,im:Math.abs(b),pair:true})});return out}
+
+// ---------- formatting for TeX ----------
+const tn=(v,d=3)=>fmt(v,d);
+const tc=(c,d=3)=>{const s=Math.max(1,cabs(c))*1e-9;const re=Math.abs(c[0])<s?0:c[0],im=Math.abs(c[1])<s?0:c[1];if(fmt(im,d)==='0')return tn(re,d);if(fmt(re,d)==='0')return (fmt(im,d)==='1'?'':fmt(im,d)==='-1'?'-':tn(im,d))+'j';return `(${tn(re,d)}${im<0?'-':'+'}${tn(Math.abs(im),d)}j)`};
+const isReal=(c,s=1)=>Math.abs(c[1])<1e-9*Math.max(1,s,cabs(c));
+function polyTeX(c,{lead=false}={}){ // ascending coefficients in z^{-1}
+ const parts=[];c.forEach((v,i)=>{if(fmt(cabs(v))==='0')return;const zt=i===0?'':i===1?'z^{-1}':`z^{-${i}}`;let s;
+  if(isReal(v)){const x=v[0],a=tn(Math.abs(x));s=(x<0?'-':'+')+(i>0&&a==='1'?'':a)+zt}else s='+'+tc(v)+zt;parts.push(s)});
+ if(!parts.length)return '0';let out=parts.join('');return out[0]==='+'?out.slice(1):out}
+function factorsTeX(items,real){const fs=[];
+ for(const it of items){const z=[it.re,it.im];
+  if(real&&it.pair){const r2=it.re*it.re+it.im*it.im;fs.push(`\\left(${polyTeX([[1,0],[-2*it.re,0],[r2,0]])}\\right)`)}
+  else if(cabs(z)<1e-12)continue;else fs.push(`\\left(${polyTeX([[1,0],cneg(z)])}\\right)`)}
+ const cnt=new Map();for(const f of fs)cnt.set(f,(cnt.get(f)||0)+1);return [...cnt].map(([f,k])=>k>1?`${f}^{${k}}`:f).join('')||'1'}
+const gTeX=(G,d)=>{let s='';if(!(isReal(G)&&fmt(G[0],4)==='1'))s+=isReal(G)?(fmt(G[0],4)==='-1'?'-':tn(G[0],4)):tc(G);if(d)s+=`z^{${-d}}`;return s};
+const piT=v=>{const t=tn(v);return t==='1'?'':t==='-1'?'-':t};
+function binomTeX(i){return i===1?'':i===2?'(n+1)':i===3?'\\tfrac{(n+1)(n+2)}{2}':`\\tbinom{n+${i-1}}{${i-1}}`}
+function seqTerms(an,roc){ // signed TeX pieces for v[n] (before the delay d)
+ const out=[],used=an.terms.map(()=>false),real=state.real;
+ an.q.forEach((c,i)=>{if(fmt(cabs(c),4)!=='0')out.push({c,body:`\\delta[n${i?'-'+i:''}]`})});
+ an.terms.forEach((t,k)=>{if(used[k])return;used[k]=true;const R=isRight(t,roc),u=R?'u[n]':'u[-n-1]',sgn=R?1:-1,b=binomTeX(t.i);
+  if(fmt(cabs(t.A),4)==='0')return;
+  if(real&&!isReal(t.p)){const j=an.terms.findIndex((s,m)=>!used[m]&&s.i===t.i&&cabs(csub(s.p,cconj(t.p)))<1e-6*Math.max(1,cabs(t.p)));if(j>=0)used[j]=true;
+   const r=cabs(t.p),th=Math.atan2(t.p[1],t.p[0])/Math.PI,a=2*cabs(t.A)*sgn,ph=Math.atan2(t.A[1],t.A[0])/Math.PI;const phs=fmt(ph)==='0'?'':(ph<0?'-':'+')+piT(Math.abs(ph))+'\\pi';
+   out.push({c:[a,0],body:`${b}(${tn(r)})^{n}\\cos\\!\\big(${piT(th)}\\pi n${phs}\\big)\\,${u}`});return}
+  const base=isReal(t.p)?tn(t.p[0]):`${tn(cabs(t.p))}e^{j${piT(Math.atan2(t.p[1],t.p[0])/Math.PI)}\\pi}`;
+  out.push({c:cscale(t.A,sgn),body:`${b}\\left(${base}\\right)^{n}${u}`})});
+ return out}
+function joinTerms(terms){if(!terms.length)return '0';return terms.map(({c,body},k)=>{let s;if(isReal(c)){const v=c[0],a=tn(Math.abs(v),3);s=(v<0?'-':k?'+':'')+(a==='1'?'':a)+(a==='1'&&!body?'1':'')}else s=(k?'+':'')+tc(c);return s+'\\,'+body}).join('')}
+
+// ---------- plotting ----------
+function prep(id){const c=$(id),r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);c.width=Math.round(r.width*d);c.height=Math.round(r.height*d);const p=c.getContext('2d');p.setTransform(d,0,0,d,0,0);p.clearRect(0,0,r.width,r.height);return{p,w:r.width,h:r.height}}
+function niceTicks(lo,hi,k=4){const span=hi-lo||1,raw=span/k,mag=10**Math.floor(Math.log10(raw)),st=[1,2,2.5,5,10].map(s=>s*mag).find(s=>s>=raw*.999);const out=[];for(let v=Math.ceil(lo/st-1e-9)*st;v<=hi+1e-9;v+=st)out.push([v,mfmt(Math.abs(v)<1e-12?0:v,3)]);return out}
+function frame(p,w,h,o){const pad={l:50,r:12,t:12,b:28};const X=v=>pad.l+(v-o.xmin)/(o.xmax-o.xmin)*(w-pad.l-pad.r),Y=v=>h-pad.b-(v-o.ymin)/(o.ymax-o.ymin)*(h-pad.t-pad.b);
+ p.lineWidth=1;p.font='11px system-ui';
+ for(const [v,l] of o.yticks){p.strokeStyle=Math.abs(v)<1e-12?'#aebeca':'#e4ebf1';p.beginPath();p.moveTo(pad.l,Y(v));p.lineTo(w-pad.r,Y(v));p.stroke();p.fillStyle='#607687';p.textAlign='right';p.fillText(l,pad.l-5,Y(v)+4)}
+ for(const [v,l] of o.xticks){p.strokeStyle=Math.abs(v)<1e-12?'#c9d5df':'#eef2f6';p.beginPath();p.moveTo(X(v),pad.t);p.lineTo(X(v),h-pad.b);p.stroke();p.fillStyle='#607687';p.textAlign='center';p.fillText(l,X(v),h-pad.b+16)}
+ return{X,Y,pad}}
+function curve(p,X,Y,ws,vals,{color,width=2,jump=0}){p.save();p.strokeStyle=color;p.lineWidth=width;p.beginPath();let pen=false,prev=0;
+ for(let i=0;i<ws.length;i++){const v=vals[i];if(v===null||!isFinite(v)){pen=false;continue}if(pen&&jump&&Math.abs(v-prev)>jump)pen=false;const px=X(ws[i]),py=Y(v);if(pen)p.lineTo(px,py);else p.moveTo(px,py);pen=true;prev=v}p.stroke();p.restore()}
+const piLabel=k=>{if(k===0)return '0';const s=k<0?'−':'',a=Math.abs(k);return s+(a===1?'':a===.5?'':a)+'π'+(a===.5?'/2':'')};
+
+function drawZ(){const{p,w}=prep('cZ'),R=state.zR,s=(w/2-16)/R,cx=w/2,cy=w/2,S=([a,b])=>[cx+a*s,cy-b*s];const M=state.M,an=state.an,roc=curROC();
+ // |X(z)| shading
+ if(state.shade){const n=110,img=p.createImageData(n,n),c=document.createElement('canvas');c.width=c.height=n;
+  for(let iy=0;iy<n;iy++)for(let ix=0;ix<n;ix++){const z=[-R+2*R*(ix+.5)/n,R-2*R*(iy+.5)/n];let L;try{L=Math.log10(cabs(Xz(M,z)))}catch(e){L=3}if(!isFinite(L))L=L>0?3:-3;
+   const t=Math.max(-1,Math.min(1,L/2)),k=4*(iy*n+ix);
+   if(t>=0){img.data[k]=255-Math.round(120*t);img.data[k+1]=255-Math.round(150*t);img.data[k+2]=255-Math.round(60*t)}else{img.data[k]=255+Math.round(20*t);img.data[k+1]=255+Math.round(10*t);img.data[k+2]=255+Math.round(30*t)}img.data[k+3]=255}
+  c.getContext('2d').putImageData(img,0,0);p.save();p.imageSmoothingEnabled=true;p.drawImage(c,cx-R*s,cy-R*s,2*R*s,2*R*s);p.restore()}
+ // ROC
+ if(roc){p.save();p.beginPath();if(isFinite(roc.outer))p.arc(cx,cy,Math.min(roc.outer,R*1.5)*s,0,TAU);else p.rect(0,0,w,w);if(roc.inner>0){p.moveTo(cx+roc.inner*s,cy);p.arc(cx,cy,roc.inner*s,0,TAU,true)}
+  p.fillStyle=state.shade?'#13836f14':'#13836f20';p.fill('evenodd');p.restore();
+  p.save();p.strokeStyle=COL.roc;p.setLineDash([5,4]);p.lineWidth=1.3;for(const r of [roc.inner,roc.outer])if(r>0&&isFinite(r)){p.beginPath();p.arc(cx,cy,r*s,0,TAU);p.stroke()}p.restore()}
+ // axes, grid, unit circle
+ p.strokeStyle='#c9d5df';p.lineWidth=1;p.beginPath();p.moveTo(0,cy);p.lineTo(w,cy);p.moveTo(cx,0);p.lineTo(cx,w);p.stroke();
+ p.font='11px system-ui';p.fillStyle='#607687';p.textAlign='center';const st=R>3?1:.5;for(let v=-Math.floor(R/st)*st;v<=R+1e-9;v+=st){if(Math.abs(v)<1e-9||Math.abs(v)>R-.18)continue;const [x]=S([v,0]),[,y]=S([0,v]);p.fillText(mfmt(v),x,cy+14);p.textAlign='left';p.fillText(mfmt(v)+'j',cx+5,y+4);p.textAlign='center';p.strokeStyle='#c9d5df';p.beginPath();p.moveTo(x,cy-3);p.lineTo(x,cy+3);p.moveTo(cx-3,y);p.lineTo(cx+3,y);p.stroke()}
+ p.fillText('Re z',w-16,cy-6);p.textAlign='left';p.fillText('Im z',cx+6,12);
+ p.strokeStyle='#94a3b8';p.lineWidth=1.6;p.beginPath();p.arc(cx,cy,s,0,TAU);p.stroke();
+ // vectors to e^{jω}
+ if(state.hover!==null){const e=[Math.cos(state.hover),Math.sin(state.hover)],[ex,ey]=S(e);p.save();p.lineWidth=1.3;
+  for(const z of M.zeros){const [x,y]=S(z);p.strokeStyle='#2563ebaa';p.beginPath();p.moveTo(x,y);p.lineTo(ex,ey);p.stroke()}
+  for(const q of M.poles){const [x,y]=S(q);p.strokeStyle='#c2410caa';p.setLineDash([4,3]);p.beginPath();p.moveTo(x,y);p.lineTo(ex,ey);p.stroke();p.setLineDash([])}
+  p.fillStyle='#13283f';p.beginPath();p.arc(ex,ey,4.5,0,TAU);p.fill();p.restore()}
+ // markers
+ const hits=[];const count=(list,c)=>list.filter(q=>cabs(csub(q,c))<1e-6).length;
+ const drawPole=(c,alpha=1,sel=false)=>{const [x,y]=S(c);p.save();p.globalAlpha=alpha;if(sel){p.fillStyle='#fde68a';p.beginPath();p.arc(x,y,11,0,TAU);p.fill()}p.strokeStyle=COL.pole;p.lineWidth=2.6;p.beginPath();p.moveTo(x-6,y-6);p.lineTo(x+6,y+6);p.moveTo(x+6,y-6);p.lineTo(x-6,y+6);p.stroke();p.restore()};
+ const drawZero=(c,alpha=1,sel=false)=>{const [x,y]=S(c);p.save();p.globalAlpha=alpha;if(sel){p.fillStyle='#fde68a';p.beginPath();p.arc(x,y,11,0,TAU);p.fill()}p.strokeStyle=COL.zero;p.fillStyle='#fff';p.lineWidth=2.4;p.beginPath();p.arc(x,y,6,0,TAU);p.fill();p.stroke();p.restore()};
+ const label=(c,k,color)=>{if(k<2)return;const [x,y]=S(c);p.fillStyle=color;p.font='bold 12px system-ui';p.textAlign='left';p.fillText(String(k),x+8,y-7)};
+ // implied roots at the origin (from z^{-d} and from unequal numbers of poles and zeros)
+ const no=an.nOrigin;if(no!==0){if(no>0)drawZero([0,0],.5);else drawPole([0,0],.5);label([0,0],Math.abs(no),no>0?COL.zero:COL.pole);}
+ for(const kind of ['z','p'])state.items[kind].forEach((it,idx)=>{const sel=state.sel&&state.sel.kind===kind&&state.sel.idx===idx;const pts=it.pair?[[it.re,it.im],[it.re,-it.im]]:[[it.re,it.im]];
+  pts.forEach((c,m)=>{(kind==='p'?drawPole:drawZero)(c,1,sel);const [x,y]=S(c);hits.push({kind,idx,mirror:m===1,x,y})})});
+ const done=[];for(const [list,col] of [[M.poles,COL.pole],[M.zeros,COL.zero]])for(const c of list){if(done.some(d=>d.list===list&&cabs(csub(d.c,c))<1e-6))continue;done.push({list,c});label(c,count(list,c),col)}
+ state.hits=hits;state.zS={s,cx,cy}}
+
+function curROC(){const an=state.an;if(!an)return null;const K=an.rocs.length;const j=Math.min(state.roc,K-1);return an.rocs[K-1-j]}
+function timeWindow(an,roc,d){const hasL=an.terms.some(t=>!isRight(t,roc)&&fmt(cabs(t.A),4)!=='0'),hasR=an.terms.some(t=>isRight(t,roc)&&fmt(cabs(t.A),4)!=='0');
+ const grow=an.terms.some(t=>isRight(t,roc)&&cabs(t.p)>1.05),shrink=an.terms.some(t=>!isRight(t,roc)&&cabs(t.p)<.95);
+ let lo,hi;if(hasL&&hasR){lo=-20;hi=20}else if(hasL){lo=shrink?-20:-30;hi=6}else{lo=-6;hi=Math.max(grow?20:30,an.q.length+4)}
+ return[lo+d,hi+d]}
+function plotTime(){const{p,w,h}=prep('cTime'),an=state.an,roc=curROC(),[lo,hi]=timeWindow(an,roc,state.d);const xs=[];for(let n=lo;n<=hi;n++)xs.push([n,xAt(an,roc,state.d,n)]);state.xs=xs;
+ const big=Math.max(...xs.map(([,v])=>cabs(v)),1e-12),cplx=!state.real&&xs.some(([,v])=>Math.abs(v[1])>1e-9*big);
+ let vmin=0,vmax=0;for(const [,v] of xs){vmin=Math.min(vmin,v[0],cplx?v[1]:0);vmax=Math.max(vmax,v[0],cplx?v[1]:0)}const padv=.12*((vmax-vmin)||1);vmin-=vmin<0?padv:0;vmax+=vmax>0?padv:0;if(vmax-vmin<1e-12){vmin=-1;vmax=1}
+ const span=hi-lo,stp=span<=26?2:5,xt=[];for(let n=Math.ceil(lo/stp)*stp;n<=hi;n+=stp)xt.push([n,mfmt(n)]);
+ const{X,Y}=frame(p,w,h,{xmin:lo-.6,xmax:hi+.6,ymin:vmin,ymax:vmax,xticks:xt,yticks:niceTicks(vmin,vmax)});
+ const stem=(n,v,color,o)=>{const x=X(n+o),y0=Y(0),y=Y(v);p.strokeStyle=color;p.lineWidth=1.6;p.beginPath();p.moveTo(x,y0);p.lineTo(x,y);p.stroke();p.beginPath();p.arc(x,y,3.3,0,TAU);p.fillStyle=color;p.fill()};
+ for(const [n,v] of xs){if(cabs(v)<1e-12*big)continue;stem(n,v[0],COL.x,cplx?-.15:0);if(cplx&&Math.abs(v[1])>1e-12)stem(n,v[1],COL.xi,.15)}
+ $('legTime').innerHTML=`<span><span class="dot" style="--c:${COL.x}"></span>${cplx?'Re x[n]':'x[n]'}</span>`+(cplx?`<span><span class="dot" style="--c:${COL.xi}"></span>Im x[n]</span>`:'')+`<span>showing ${mfmt(lo)} ≤ n ≤ ${hi}</span>`}
+
+function stableROC(roc){return roc&&roc.inner<1-1e-9&&roc.outer>1+1e-9}
+function plotFreq(){const roc=curROC(),ok=stableROC(roc),M=state.M,ws=Array.from({length:801},(_,i)=>-Math.PI+TAU*i/800),xt=[-1,-.5,0,.5,1].map(k=>[k*Math.PI,piLabel(k)]);
+ const vals=ok?ws.map(w=>{try{return Xz(M,[Math.cos(w),Math.sin(w)])}catch(e){return [Infinity,0]}}):null;
+ const msg=(p,w,h)=>{p.fillStyle='#795311';p.font='13px system-ui';p.textAlign='center';p.fillText('The unit circle is not inside this ROC,',w/2,h/2-8);p.fillText('so the DTFT X(e^{jω}) does not exist.',w/2,h/2+10)};
+ {const{p,w,h}=prep('cMag');if(!ok){frame(p,w,h,{xmin:-Math.PI,xmax:Math.PI,ymin:0,ymax:1,xticks:xt,yticks:[]});msg(p,w,h)}else{
+  const db=state.mag==='db';let ys=vals.map(v=>cabs(v));if(db)ys=ys.map(v=>Math.max(-80,20*Math.log10(Math.max(v,1e-300))));
+  const fin=ys.filter(isFinite),mx=Math.max(...fin),mn=Math.min(...fin);let ymin,ymax;if(db){ymax=Math.ceil((mx+3)/10)*10;ymin=Math.max(Math.floor((mn-3)/10)*10,ymax-80);if(ymax-ymin<20)ymin=ymax-20}else{ymin=0;ymax=1.12*mx||1}
+  const{X,Y,pad}=frame(p,w,h,{xmin:-Math.PI,xmax:Math.PI,ymin,ymax,xticks:xt,yticks:niceTicks(ymin,ymax)});
+  curve(p,X,Y,ws,ys.map(v=>Math.max(v,ymin)),{color:COL.mag,width:2.4});
+  if(state.hover!==null){p.save();p.strokeStyle='#64748b';p.setLineDash([3,3]);p.beginPath();p.moveTo(X(state.hover),pad.t);p.lineTo(X(state.hover),h-pad.b);p.stroke();p.restore()}}}
+ {const{p,w,h}=prep('cPh');if(!ok){frame(p,w,h,{xmin:-Math.PI,xmax:Math.PI,ymin:-1,ymax:1,xticks:xt,yticks:[]});msg(p,w,h)}else{
+  const m=Math.max(...vals.map(cabs).filter(isFinite),1e-300),ph=vals.map(v=>{const a=cabs(v);if(!isFinite(a)||a<1e-2*m)return null;return Math.atan2(v[1],v[0])/Math.PI});
+  const{X,Y,pad}=frame(p,w,h,{xmin:-Math.PI,xmax:Math.PI,ymin:-1.15,ymax:1.15,xticks:xt,yticks:[-1,-.5,0,.5,1].map(v=>[v,piLabel(v)])});
+  curve(p,X,Y,ws,ph,{color:COL.mag,width:2.2,jump:.9});
+  if(state.hover!==null){p.save();p.strokeStyle='#64748b';p.setLineDash([3,3]);p.beginPath();p.moveTo(X(state.hover),pad.t);p.lineTo(X(state.hover),h-pad.b);p.stroke();p.restore()}}}}
+
+function readout(){const el=$('readout');if(state.hover===null){el.innerHTML='Hover over a frequency plot, or near the unit circle in the z-plane, to read X(e<sup>jω</sup>) as a product of vector lengths.';return}
+ const M=state.M,w=state.hover,e=[Math.cos(w),Math.sin(w)];const dz=M.zeros.map(z=>cabs(csub(e,z))),dp=M.poles.map(q=>cabs(csub(e,q)));
+ const prod=a=>a.reduce((s,v)=>s*v,1),g=cabs(M.G),val=g*prod(dz)/prod(dp);const ok=stableROC(curROC());
+ el.innerHTML=`ω = ${phfmt(w/Math.PI)} &nbsp;·&nbsp; |X(e<sup>jω</sup>)| = |G| · (product of <span style="color:${COL.zero}">zero distances</span>) / (product of <span style="color:${COL.pole}">pole distances</span>) = ${mfmt(g)} · ${dz.length?dz.map(v=>mfmt(v)).join(' · '):'1'} / ${dp.length?dp.map(v=>mfmt(v)).join(' · '):'1'} = <b>${isFinite(val)?mfmt(val,4):'∞'}</b>`+(ok?'':' <span style="color:#795311">(the unit circle is outside this ROC, so this is X(z) on |z| = 1, not a DTFT)</span>')+'. Poles at z = 0 (and the factor z<sup>−d</sup>) have distance 1 and do not change the magnitude.'}
+
+// ---------- TeX panels ----------
+let texTimer=null,lastTex={};
+function setTex(id,html){if(lastTex[id]===html)return;lastTex[id]=html;const el=$(id);el.innerHTML=html;if(window.MathJax&&MathJax.typesetPromise)MathJax.typesetPromise([el]).catch(()=>{})}
+function updateTex(){const M=state.M,an=state.an,roc=curROC(),real=state.real;
+ const g=gTeX(M.G,M.d),num=factorsTeX(state.items.z,real),den=factorsTeX(state.items.p,real);
+ const fact=state.items.p.length?`${g}\\dfrac{${num}}{${den}}`:`${g}${num==='1'&&g?'':num}`;
+ const b=an.B.map(v=>cmul(M.G,v)),bT=polyTeX(b),aT=polyTeX(an.A);const zd=M.d?`z^{${-M.d}}`:'';
+ let html=`\\(X(z)=${fact||'1'}\\)`;
+ html+=`<br>\\(\\phantom{X(z)}=${zd}${state.items.p.length?`\\dfrac{${bT}}{${aT}}`:`\\left(${bT}\\right)`}\\)`;
+ if(roc&&isFinite(roc.outer)===false&&M.d>=0){const terms=[];
+  for(let k=1;k<an.A.length;k++)if(fmt(cabs(an.A[k]),4)!=='0')terms.push({c:cneg(an.A[k]),body:`y[n-${k}]`});
+  b.forEach((c,k)=>{if(fmt(cabs(c),4)!=='0'){const s=k+M.d;terms.push({c,body:`x[n${s?'-'+s:''}]`})}});
+  html+=`<br><span style="font-size:13px;color:#52677c">This ROC is causal, so X(z) can be read as the transfer function H(z) = Y(z)/X(z) of the system</span><br>\\(y[n]=${joinTerms(terms)}\\)`}
+ setTex('xzTex',html);
+ // partial fractions and the sequence
+ const pf=[];an.q.forEach((c,i)=>{if(fmt(cabs(c),4)!=='0')pf.push({c,body:i?`z^{-${i}}`:''})});
+ an.terms.forEach(t=>{if(fmt(cabs(t.A),4)==='0')return;pf.push({c:t.A,body:`\\dfrac{1}{\\left(${polyTeX([[1,0],cneg(t.p)])}\\right)${t.i>1?'^{'+t.i+'}':''}}`})});
+ const zdl=M.d?`z^{${-M.d}}\\Big[`:'',zdr=M.d?'\\Big]':'';
+ let xh=`<span style="font-size:13px;color:#52677c">Partial fractions${an.terms.some(t=>t.i>1)?' (a repeated pole gives terms with higher powers)':''}:</span><br>\\(X(z)=${zdl}${joinTerms(pf).replace(/\\,(?=\+|-|$)/g,'')||'0'}${zdr}\\)`;
+ const st=seqTerms(an,roc),body=joinTerms(st);
+ xh+=`<br><span style="font-size:13px;color:#52677c">Each term \\(\\tfrac{A}{1-pz^{-1}}\\) is inverted using the ROC: \\(A\\,p^n u[n]\\) if the pole is inside the ROC's inner circle, \\(-A\\,p^n u[-n-1]\\) if it is outside the outer circle.</span><br>`;
+ xh+=M.d?`\\(x[n]=v[n-${M.d}],\\quad v[n]=${body}\\)`.replace('n--','n+'):`\\(x[n]=${body}\\)`;
+ setTex('xnTex',xh)}
+function scheduleTex(now){clearTimeout(texTimer);if(now)updateTex();else texTimer=setTimeout(updateTex,180)}
+
+// ---------- verdict / stats ----------
+const rtxt=v=>mfmt(v,3);
+function rocText(roc,an,d){let s;if(!an.rads.length)s='all z';else if(roc.inner===0)s=`|z| < ${rtxt(roc.outer)}`;else if(!isFinite(roc.outer))s=`|z| > ${rtxt(roc.inner)}`;else s=`${rtxt(roc.inner)} < |z| < ${rtxt(roc.outer)}`;
+ const ex=[];if(an.nOrigin<0&&roc.inner===0)ex.push('z = 0');if(d<0&&!isFinite(roc.outer))ex.push('z = ∞');if(!an.rads.length&&an.nOrigin<0&&!ex.includes('z = 0'))ex.push('z = 0');
+ return s+(ex.length?`, except ${ex.join(' and ')}`:'')}
+function verdict(){const an=state.an,roc=curROC(),d=state.d,K=an.rocs.length;
+ $('rocPills').innerHTML=an.rocs.map((r,j)=>{const k=K-1-j;return `<button class="pill${k===Math.min(state.roc,K-1)?' selected':''}" data-roc="${k}">${rocText(r,an,d)}</button>`}).reverse().join('');
+ document.querySelectorAll('#rocPills .pill').forEach(b=>b.addEventListener('click',()=>{state.roc=+b.dataset.roc;render(true)}));
+ const right=!isFinite(roc.outer),left=roc.inner===0&&an.rads.length>0,finite=!an.rads.length||an.terms.every(t=>fmt(cabs(t.A),4)==='0');
+ const type=finite?'finite-length':right?'right-sided':left?'left-sided':'two-sided';
+ const causal=right&&d>=0,stable=stableROC(roc);
+ const why={type:finite?'there are no poles away from z = 0, so x[n] has finitely many nonzero samples':right?'the ROC is the outside of a circle':left?'the ROC is the inside of a circle':'the ROC is a ring between two circles',
+  causal:causal?'the ROC is outside the outermost pole and includes z = ∞':right?`the factor z<sup>${-d}</sup> puts a pole at z = ∞`:'the ROC is not the outside of the outermost pole',
+  stable:stable?'the ROC contains the unit circle':'the ROC does not contain the unit circle'};
+ $('verdict').innerHTML=`<b>ROC:</b> ${rocText(roc,an,d)}${K>1?` &nbsp;<span style="color:#6a7c8c">(${K} possible ROCs for these poles)</span>`:''}<br><b>x[n] is ${type}</b>: ${why.type}.<br><b>Causal:</b> <span class="${causal?'yes':'no'}">${causal?'yes':'no'}</span> (${why.causal}).<br><b>Stable</b> (Σ|x[n]| &lt; ∞)<b>:</b> <span class="${stable?'yes':'no'}">${stable?'yes':'no'}</span> (${why.stable}).<br><b>DTFT X(e<sup>jω</sup>):</b> ${stable?'exists; it is X(z) on the unit circle':'does not exist for this ROC'}.`;
+ const list=items=>items.length?items.map(it=>it.pair?`${mfmt(Math.hypot(it.re,it.im))}e<sup>±j${fmt(Math.atan2(it.im,it.re)/Math.PI)}π</sup>`:cfmt([it.re,it.im])).join(', '):'none';
+ const no=an.nOrigin;$('stats').innerHTML=`<b>Poles:</b> ${list(state.items.p)}${no<0?` &nbsp;+ ${-no} at z = 0`:''} &nbsp;·&nbsp; <b>Zeros:</b> ${list(state.items.z)}${no>0?` &nbsp;+ ${no} at z = 0`:''}<br>Counting the ones at z = 0, X(z) has as many poles as zeros${d<0?' (plus a pole at z = ∞ from z<sup>'+(-d)+'</sup>)':''}. The poles split the plane into ${K} ring${K>1?'s':''}; each is a possible ROC, and each gives a different x[n] with the same algebraic X(z).`}
+
+// ---------- inputs ----------
+const itemText=items=>items.map(it=>{if(it.pair){const r=Math.hypot(it.re,it.im),th=Math.atan2(it.im,it.re)/Math.PI;return `${fmt(r,4)} e^(j ${fmt(th,4)}pi)`}return Math.abs(it.im)>0?cfmt([it.re,it.im],4).replace(/\s/g,'').replace('−','-'):fmt(it.re,4)}).join(', ');
+const coefText=c=>c.map(v=>isReal(v)?fmt(v[0],4):cfmt(v,4).replace(/\s/g,'').replace(/−/g,'-')).join(', ');
+function syncInputs(){const act=document.activeElement;const set=(id,v)=>{if(act!==$(id))$(id).value=v};
+ set('pText',itemText(state.items.p));set('zText',itemText(state.items.z));set('gText',isReal(state.G)?fmt(state.G[0],4):cfmt(state.G,4).replace(/\s/g,''));set('dText',String(state.d));
+ const b=state.an.B.map(v=>cmul(state.G,v)),a=state.an.A;const bb=state.d>0?Array(state.d).fill([0,0]).concat(b):b,aa=state.d<0?Array(-state.d).fill([0,0]).concat(a):a;set('bText',coefText(bb));set('aText',coefText(aa));
+ document.querySelectorAll('#presets .pill').forEach(b=>b.classList.toggle('selected',b.dataset.p===state.preset));
+ document.querySelectorAll('[data-mag]').forEach(b=>b.classList.toggle('selected',b.dataset.mag===state.mag));
+ $('realMode').checked=state.real;$('shade').checked=state.shade}
+function showErr(id,msg){const e=$(id);e.textContent=msg||'';e.style.display=msg?'block':'none'}
+function applyPZ(){try{const P=parseList($('pText').value),Z=parseList($('zText').value),G=parseNumber($('gText').value||'1'),d=parseInt($('dText').value||'0',10);
+  if(!Number.isInteger(d)||Math.abs(d)>20)throw Error('d must be an integer between −20 and 20');if(P.length>12||Z.length>12)throw Error('Use at most 12 poles and 12 zeros');if(cabs(G)<1e-12)throw Error('The gain G must be nonzero');
+  const mk=list=>state.real?pairUp(list):list.map(niceC).map(([re,im])=>({re,im,pair:false}));
+  let ip=mk(P),iz=mk(Z);
+  if(state.real&&!isReal(G)){state.real=false;ip=toSingles(ip);iz=toSingles(iz)}
+  state.items={p:ip,z:iz};state.G=G;state.d=d;state.roc=0;state.preset=null;state.sel=null;showErr('errPZ');render(true)}catch(e){showErr('errPZ',e.message)}}
+function applyBA(){try{let b=parseList($('bText').value),a=parseList($('aText').value);if(!b.length||!a.length)throw Error('Enter at least one coefficient in b and in a');if(b.length>13||a.length>13)throw Error('Use at most 12 powers of z^(−1)');
+  let db=0,da=0;while(b.length&&cabs(b[0])<1e-14){b.shift();db++}while(a.length&&cabs(a[0])<1e-14){a.shift();da++}if(!b.length)throw Error('The numerator is zero');if(!a.length)throw Error('The denominator is zero');
+  const zr=polyRoots(b),pr=polyRoots(a),G=niceC(cdiv(b[0],a[0]));const real=b.every(v=>isReal(v))&&a.every(v=>isReal(v));
+  const ip=real?toPairs(pr):null,iz=real?toPairs(zr):null;
+  if(ip&&iz){state.real=true;state.items={p:ip,z:iz}}else{state.real=false;const sg=r=>r.map(niceC).map(([re,im])=>({re,im,pair:false}));state.items={p:sg(pr),z:sg(zr)}}
+  state.G=G;state.d=db-da;state.roc=0;state.preset=null;state.sel=null;showErr('errBA');render(true)}catch(e){showErr('errBA',e.message)}}
+
+// ---------- main render ----------
+function render(full){state.M=model();try{state.an=analyze(state.M)}catch(e){showErr('errPZ','Could not expand X(z): '+e.message);return}
+ if(!drag){const rs=[...state.M.poles,...state.M.zeros].map(cabs);state.zR=Math.min(5,Math.max(1.5,1.22*Math.max(1,...rs)))}
+ syncInputs();drawZ();plotTime();plotFreq();readout();verdict();scheduleTex(full)}
+
+// ---------- z-plane interaction ----------
+let drag=null,raf=0;
+function zFromEvent(e){const c=$('cZ'),r=c.getBoundingClientRect(),{s,cx,cy}=state.zS;return[(e.clientX-r.left-cx)/s,-(e.clientY-r.top-cy)/s]}
+function snap(kind,it,[x,y],mirror){if(mirror)y=-y;const R=state.zR;const m=Math.hypot(x,y);if(m>R){x*=R/m;y*=R/m}
+ x=Math.round(x*100)/100;y=Math.round(y*100)/100;
+ if(state.real&&!it.pair)y=0;if(state.real&&it.pair){y=Math.abs(y);if(y<.025)y=0}
+ const r=Math.hypot(x,y);if(r>0&&Math.abs(r-1)<.025){if(state.real&&!it.pair){x=Math.sign(x)}else{const a=Math.atan2(y,x);x=nice(Math.cos(a));y=nice(Math.sin(a))}}
+ it.re=x;it.im=y}
+$('cZ').addEventListener('pointerdown',e=>{const c=$('cZ'),r=c.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;let best=null,bd=15;
+ for(const h of state.hits){const dd=Math.hypot(h.x-px,h.y-py);if(dd<bd){bd=dd;best=h}}
+ if(best){drag=best;state.sel={kind:best.kind,idx:best.idx};state.preset=null;c.setPointerCapture(e.pointerId);c.style.cursor='grabbing';e.preventDefault()}else{state.sel=null}render(false)});
+$('cZ').addEventListener('pointermove',e=>{if(drag){const it=state.items[drag.kind][drag.idx];snap(drag.kind,it,zFromEvent(e),drag.mirror);if(!raf)raf=requestAnimationFrame(()=>{raf=0;render(false)});return}
+ const z=zFromEvent(e),r=Math.hypot(z[0],z[1]);const c=$('cZ'),rc=c.getBoundingClientRect(),px=e.clientX-rc.left,py=e.clientY-rc.top;
+ c.style.cursor=state.hits.some(h=>Math.hypot(h.x-px,h.y-py)<15)?'grab':'default';
+ const nh=Math.abs(r-1)<.15?Math.atan2(z[1],z[0]):null;if(nh!==state.hover){state.hover=nh;drawZ();plotFreq();readout()}});
+const endDrag=()=>{if(drag){drag=null;$('cZ').style.cursor='default';render(true)}};
+$('cZ').addEventListener('pointerup',endDrag);$('cZ').addEventListener('pointercancel',endDrag);
+$('cZ').addEventListener('pointerleave',()=>{if(!drag&&state.hover!==null){state.hover=null;drawZ();plotFreq();readout()}});
+['cMag','cPh'].forEach(id=>{const c=$(id),move=e=>{const r=c.getBoundingClientRect(),pt=e.touches?e.touches[0]:e,frac=(pt.clientX-r.left-50)/(r.width-62);if(frac<0||frac>1)return;state.hover=(-1+2*frac)*Math.PI;drawZ();plotFreq();readout()};
+ c.addEventListener('mousemove',move);c.addEventListener('touchstart',move,{passive:true});c.addEventListener('mouseleave',()=>{state.hover=null;drawZ();plotFreq();readout()})});
+function removeSel(){if(!state.sel)return;state.items[state.sel.kind].splice(state.sel.idx,1);state.sel=null;state.preset=null;render(true)}
+document.addEventListener('keydown',e=>{if((e.key==='Delete'||e.key==='Backspace')&&state.sel&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();removeSel()}});
+const addItem=(kind,pair)=>{const L=state.items[kind],n=expand(L).length;if(n+(pair?2:1)>12)return;
+ const it=kind==='p'?(pair?pairOf(.7,Math.PI/3):realOf(.5)):(pair?pairOf(1,2*Math.PI/3):realOf(-1));
+ if(state.real)L.push(it);else L.push(...toSingles([it]));state.sel={kind,idx:L.length-1};state.preset=null;render(true)};
+$('addP').onclick=()=>addItem('p',false);$('addPP').onclick=()=>addItem('p',true);$('addZ').onclick=()=>addItem('z',false);$('addZZ').onclick=()=>addItem('z',true);$('delSel').onclick=removeSel;
+$('realMode').addEventListener('change',e=>{if(e.target.checked){const P=toPairs(expand(state.items.p)),Z=toPairs(expand(state.items.z));
+  state.items={p:P||pairUp(expand(state.items.p)),z:Z||pairUp(expand(state.items.z))};if(!isReal(state.G))state.G=[cabs(state.G),0];state.real=true}else{state.real=false;state.items={p:toSingles(state.items.p),z:toSingles(state.items.z)}}state.sel=null;render(true)});
+$('shade').addEventListener('change',e=>{state.shade=e.target.checked;drawZ()});
+document.querySelectorAll('[data-mag]').forEach(b=>b.addEventListener('click',()=>{state.mag=b.dataset.mag;syncInputs();plotFreq()}));
+$('applyPZ').onclick=applyPZ;['pText','zText','gText','dText'].forEach(id=>$(id).addEventListener('keydown',e=>{if(e.key==='Enter')applyPZ()}));
+$('applyBA').onclick=applyBA;['bText','aText'].forEach(id=>$(id).addEventListener('keydown',e=>{if(e.key==='Enter')applyBA()}));
+$('presets').innerHTML=Object.entries(PRE).map(([k,P])=>`<button class="pill" data-p="${k}">${P.name}</button>`).join('');
+document.querySelectorAll('#presets .pill').forEach(b=>b.addEventListener('click',()=>{loadPreset(b.dataset.p);render(true)}));
+
+// ---------- predict-first questions ----------
+const sup=t=>t.replace(/\^\{([^}]*)\}/g,'<sup>$1</sup>').replace(/_\{([^}]*)\}/g,'<sub>$1</sub>');
+const QS=[
+ [{preset:'two',roc:0},'X(z) = 1/[(1 − ½z^{−1})(1 − 2z^{−1})] has poles at ½ and 2. Before clicking through the ROC buttons: how many ROCs are possible? Which one gives a causal x[n], which one a stable x[n]? Can x[n] be both?','Three ROCs: |z| &lt; ½ (left-sided), ½ &lt; |z| &lt; 2 (two-sided), and |z| &gt; 2 (right-sided). Partial fractions give X(z) = (−1/3)/(1 − ½z^{−1}) + (4/3)/(1 − 2z^{−1}). For |z| &gt; 2 both poles are inside the inner circle: x[n] = −(1/3)(½)^{n}u[n] + (4/3)2^{n}u[n], causal but growing (unstable). For ½ &lt; |z| &lt; 2 the pole at 2 is outside: x[n] = −(1/3)(½)^{n}u[n] − (4/3)2^{n}u[−n−1], two-sided and stable, because the ring contains the unit circle. No ROC is both causal and stable: causality needs |z| &gt; 2, which excludes the unit circle.'],
+ [{preset:'res',roc:0},'Two poles at 0.9e^{±jπ/4} (and two zeros at z = 0). Predict where |X(e^{jω})| peaks and what x[n] looks like. Then drag one pole toward the unit circle.','The peak is near ω = π/4, where e^{jω} is closest to the pole, so the pole distance in the denominator is smallest. x[n] is a decaying cosine: (0.9)^{n} times a cosine of frequency π/4. As the pole approaches |z| = 1 the peak gets taller and narrower and x[n] decays more slowly. On or outside the unit circle the causal ROC no longer contains |z| = 1, so the system is unstable.'],
+ [{preset:'notch',roc:0},'Zeros at e^{±jπ/2} (on the unit circle) and poles at 0.95e^{±jπ/2}. Predict |X(e^{jω})| at ω = π/2 and far from π/2.','At ω = π/2 a zero sits exactly on the unit circle, so one zero distance is 0 and |X| = 0. Far from π/2 each zero and its nearby pole are almost the same distance from e^{jω}, so their ratio is about 1 and |X| ≈ 1. This is a notch filter: it removes one frequency and passes the rest. Move the poles closer to the zeros and the notch gets narrower.'],
+ [{preset:'allpass',roc:0},'A pole at 0.6, a zero at 1/0.6 ≈ 1.667 and gain G = 0.6. Predict |X(e^{jω})|.','It is constant: |X(e^{jω})| = 1 for every ω. For real a, |1 − a^{−1}e^{−jω}| = a^{−1}|1 − ae^{−jω}|, so the zero distance is 1/a times the pole distance, and G = a cancels the factor. This is an all-pass system: it changes only the phase (look at the phase plot, which is not a straight line).'],
+ [{preset:'dbl',roc:0},'X(z) = 1/(1 − ½z^{−1})^{2}, a double pole at ½. Predict x[n] for |z| &gt; ½. Then select |z| &lt; ½.','For |z| &gt; ½: x[n] = (n+1)(½)^{n}u[n]. A repeated pole multiplies p^{n} by a polynomial in n. For |z| &lt; ½: x[n] = −(n+1)(½)^{n}u[−n−1], left-sided. Check one value: for |z| &gt; ½, x[1] = 2·½ = 1. Drag one of the two poles a little and the closed form switches to two separate geometric terms.'],
+ [{preset:'fir',roc:0},'G = 0.2 and four zeros at e^{±j2π/5}, e^{±j4π/5}, with no poles away from the origin. Where are the poles, what is the ROC, and what is x[n]?','All four poles are at z = 0, so the only ROC is all z except 0, and x[n] has finite length. Multiplying out gives X(z) = 0.2(1 + z^{−1} + z^{−2} + z^{−3} + z^{−4}), so x[n] = 0.2 for 0 ≤ n ≤ 4: a 5-point moving average. Its frequency response is zero exactly where the zeros sit on the unit circle, ω = ±2π/5 and ±4π/5, matching sin(5ω/2)/(5 sin(ω/2)).'],
+ [{preset:'grow',roc:0},'One pole at z = 1.2. With the causal ROC |z| &gt; 1.2, what happens to x[n]? Is there a stable choice?','For |z| &gt; 1.2, x[n] = (1.2)^{n}u[n] grows without bound: causal but unstable (the ROC misses the unit circle). The other ROC, |z| &lt; 1.2, contains the unit circle: x[n] = −(1.2)^{n}u[−n−1], which is stable (it decays as n → −∞) but not causal. A causal system is stable only if all its poles are inside the unit circle.']];
+$('questions').innerHTML=QS.map(([L,q,a],i)=>`<div class="question"><strong>Predict first · Question ${i+1}</strong><button class="load" data-q="${i}">Load this setup</button><p>${sup(q)}</p><details><summary>Show answer</summary><p>${sup(a)}</p></details></div>`).join('');
+document.querySelectorAll('[data-q]').forEach(b=>b.addEventListener('click',()=>{const L=QS[+b.dataset.q][0];loadPreset(L.preset);state.roc=L.roc;render(true);$('cZ').scrollIntoView({behavior:'smooth',block:'center'})}));
+window.addEventListener('resize',()=>{if(state.an){drawZ();plotTime();plotFreq()}});
+loadPreset('exp');render(true);
+</script>
+</body></html>
