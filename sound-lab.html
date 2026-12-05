@@ -15,13 +15,14 @@
 <title>Fourier Sound Lab · EE3015</title>
 <style>
 :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1b2939;background:#f4f7fb}*{box-sizing:border-box}body{margin:0}header{background:#13283f;color:white;padding:29px max(20px,calc((100vw - 1100px)/2)) 24px}header h1{font-size:clamp(25px,3.2vw,36px);letter-spacing:-.8px;margin:4px 0 8px}header p{color:#c5d4e3;margin:0;font-size:15px}.kicker{font-size:12px;color:#80d3ff;letter-spacing:2px;font-weight:800}main{max-width:1100px;margin:0 auto;padding:24px 20px 50px}.tabs{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:18px}button{font:inherit;cursor:pointer}.tab{border:1px solid #d4e0eb;background:#fff;padding:13px 18px;border-radius:11px;color:#37516c;font-weight:700}.tab.active{color:#fff;background:#1467a8;border-color:#1467a8}.panel{background:#fff;border:1px solid #e0e8f0;border-radius:16px;box-shadow:0 4px 18px #223c5710;padding:24px;margin-bottom:18px}h2{font-size:23px;letter-spacing:-.4px;margin:0 0 8px}h3{font-size:16px;margin:0 0 14px}.subtitle{color:#52677c;font-size:14px;line-height:1.6;margin:0 0 20px}.equation{text-align:center;font-family:Georgia,"Times New Roman",serif;font-size:clamp(15px,2vw,21px);background:#f2f7fc;border-radius:10px;padding:16px 8px;margin-bottom:20px;overflow-x:auto}.layout{display:grid;grid-template-columns:1fr 1fr;gap:16px}.control{margin-bottom:19px}.control label{display:flex;justify-content:space-between;gap:10px;color:#344a60;font-weight:650;font-size:14px;margin-bottom:8px}.value{font-variant-numeric:tabular-nums;color:#09649f}input[type=range]{width:100%;accent-color:#1678b5}.small{font-size:12px;color:#6a7c8c;line-height:1.5}.pillrow{display:flex;gap:6px;flex-wrap:wrap}.pill{padding:9px 14px;border:1px solid #cddceb;background:#fff;border-radius:8px;color:#365069;font-size:14px}.pill.selected{background:#e7f3ff;border-color:#1474af;color:#085e99;font-weight:750}.audio{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#ecf7ff;border:1px solid #c9e8fa;border-radius:12px;padding:15px 18px;margin:10px 0 18px}.play{border:0;color:white;background:#1468a9;font-weight:750;border-radius:10px;padding:12px 19px;min-width:125px}.play:hover{background:#0b568f}.stop{border:1px solid #b7d6e8;background:white;color:#1a5276;border-radius:9px;padding:11px 14px}.status{font-size:13px;color:#31556e;flex:1}.viz{margin-top:18px}.vizbox{border:1px solid #e0e7ef;border-radius:11px;padding:13px;background:white;min-width:0}.vizbox h3{margin-bottom:4px}.vizbox .small{margin-bottom:10px}canvas{display:block;width:100%;height:205px}.legend{font-size:12px;color:#597085;margin:7px 0 0}.dot{display:inline-block;width:9px;height:9px;background:#0f7fb9;border-radius:9px;margin-right:4px}.dot.gray{background:#99a9b8}.question{background:#fff9e9;border:1px solid #f4e3ba;border-radius:12px;padding:17px 19px;margin-top:18px}.question strong{font-size:14px;color:#795311}.question p{margin:7px 0 11px;font-size:14px;line-height:1.55}details{font-size:14px;color:#4b5f71}details summary{color:#0e689c;font-weight:700;cursor:pointer}details p{line-height:1.6;margin-bottom:0}footer{text-align:center;color:#6a7d8b;font-size:12px;margin-top:25px}.hidden{display:none!important}.radio{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin:10px 0}.radio label{cursor:pointer}.hint{background:#f5f9fc;border-left:3px solid #3998c8;padding:9px 12px;font-size:12px;color:#516a7b;line-height:1.45;margin-top:10px}@media(max-width:740px){.layout{grid-template-columns:1fr}.panel{padding:17px}.tab{flex:1;min-width:130px;padding:11px 9px;font-size:13px}canvas{height:190px}}.mrow{display:flex;gap:6px}.mrow input{flex:1;min-width:0;border:1px solid #cddceb;border-radius:8px;padding:9px 10px;font:14px ui-monospace,SFMono-Regular,Consolas,monospace}.mrow button{border:0;background:#1467a8;color:#fff;border-radius:8px;padding:0 14px;font-weight:700}.mchip{font-size:12.5px;padding:6px 10px}.merr{color:#b91c1c;font-size:12.5px;margin-top:6px}
+.sg-check{display:flex;align-items:center;gap:8px;color:#344a60;font-weight:600;font-size:14px;cursor:pointer}.sg-check input{accent-color:#1467a8}
 </style>
 <style>.site-nav{box-sizing:border-box;display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:12px max(20px,calc((100vw - 1160px)/2));background:#13283f;color:white;font:14px Inter,system-ui,sans-serif}.site-nav a{color:#dbeafe!important;text-decoration:none!important;margin-right:17px}.site-nav a:hover{text-decoration:underline!important}.site-nav .site-brand{font-weight:750;color:white!important;font-size:16px}.site-nav div{display:flex;flex-wrap:wrap;gap:0}</style></head>
 <body><nav class="site-nav" aria-label="Site navigation"><a class="site-brand" href="index.html">∿ Fourier Learning Lab</a><div><a href="index.html">Home</a><a href="explorer.html">Series Explorer</a><a href="sound-lab.html">Sound Lab</a><a href="convolution.html">Convolution</a><a href="filtering.html">Filter Lab</a><a href="draw.html">Draw a Signal</a><a href="properties.html">FS Properties</a><a href="ctft.html">CTFT</a><a href="dtft.html">DTFT</a><a href="sampling.html">Sampling</a><a href="ztransform.html">z-Transform</a><a href="practice.html">Practice</a></div></nav>
 <header><div class="kicker">EE3015 · SIGNALS &amp; SYSTEMS</div><h1>Fourier Sound Lab</h1><p>Change a coefficient. Predict the spectrum. Hear the result.</p></header>
 <main>
-<nav class="tabs" aria-label="Experiments"><button class="tab active" data-exp="mix">1 · Harmonic mixing</button><button class="tab" data-exp="square">2 · Square-wave synthesis</button><button class="tab" data-exp="am">3 · Amplitude modulation</button><button class="tab" data-exp="fm">4 · Frequency modulation</button><button class="tab" data-exp="inst">5 · Real instrument</button></nav>
-<section class="panel">
+<nav class="tabs" aria-label="Experiments"><button class="tab active" data-exp="mix">1 · Harmonic mixing</button><button class="tab" data-exp="square">2 · Square-wave synthesis</button><button class="tab" data-exp="am">3 · Amplitude modulation</button><button class="tab" data-exp="fm">4 · Frequency modulation</button><button class="tab" data-exp="inst">5 · Real instrument</button><button class="tab" id="song-tab">6 · Filter a song</button></nav>
+<section class="panel" id="main-panel">
  <h2 id="exp-title">Experiment 1: Harmonic mixing</h2><p id="exp-subtitle" class="subtitle"></p><div class="equation" id="equation"></div>
  <div class="layout"><div id="exp-controls"></div><div>
  <div class="control"><label for="volume">Volume <span id="vol-label" class="value">25%</span></label><input type="range" id="volume" min="0" max="80" step="1" value="25"><div class="small">Start at a comfortable listening level; the output is normalized to avoid clipping.</div></div>
@@ -30,7 +31,39 @@
  </div></div>
  <div class="layout viz"><div class="vizbox"><h3>Time-domain waveform</h3><div class="small" id="time-label">Two fundamental periods</div><canvas id="time-canvas" aria-label="Time domain waveform plot"></canvas><div class="legend" id="time-legend"><span class="dot"></span> Synthesized signal</div></div><div class="vizbox"><h3>Magnitude spectrum</h3><div class="small" id="spec-label">Positive-frequency component amplitudes</div><canvas id="spec-canvas" aria-label="Magnitude spectrum plot"></canvas><div class="legend" id="spec-legend"><span class="dot"></span> Amplitude of each cosine/sine component</div></div></div>
  <div class="question"><strong>THINK → LISTEN → EXPLAIN</strong><p id="question"></p><details><summary>Reveal explanation</summary><p id="answer"></p></details></div>
-</section><footer>Standalone interactive teaching demo · Audio uses your browser's Web Audio API · A brief fade-in/out prevents clicks caused by starting or stopping playback.</footer>
+</section>
+<section class="panel hidden" id="song-panel">
+ <h2>Experiment 6: Filter a song</h2>
+ <p class="subtitle">Each instrument puts its energy in its own range of frequencies: a bass line lives at the bottom of the spectrum, a hi-hat near the top. A filter multiplies the spectrum by its frequency response H(f), so it can remove an instrument, but only in the frequency ranges that instrument does not share with the others. Listen to the demo band first, where we know exactly which part belongs to which instrument, then try your own music.</p>
+ <div class="equation">Y(f) = H(f) · X(f) &nbsp;&nbsp;⟺&nbsp;&nbsp; in dB: &nbsp;|Y(f)|<sub>dB</sub> = |X(f)|<sub>dB</sub> + 20 log<sub>10</sub>|H(f)|</div>
+ <div class="layout">
+  <div>
+   <div class="control"><label>Music</label>
+    <div class="pillrow"><button class="pill selected" id="sg-demo">Demo band (synthesized)</button><label class="pill" for="sg-file" id="sg-upl">⤒ Upload your music…</label><input type="file" id="sg-file" accept="audio/*,.mp3,.wav,.m4a,.ogg,.flac" class="hidden"></div>
+    <div class="small" id="sg-src" style="margin-top:8px"></div></div>
+   <div class="control"><label>Filter type</label><div class="pillrow" id="sg-types"><button class="pill" data-t="off">Off</button><button class="pill" data-t="lp">Lowpass</button><button class="pill" data-t="hp">Highpass</button><button class="pill" data-t="bp">Bandpass</button><button class="pill" data-t="bs">Band-stop</button></div></div>
+   <div class="control" id="sg-f1w"><label for="sg-f1"><span id="sg-f1lab">Cutoff</span><span class="value" id="sg-f1v"></span></label><input type="range" id="sg-f1" min="0" max="1000" step="1"></div>
+   <div class="control" id="sg-f2w"><label for="sg-f2"><span>Upper edge</span><span class="value" id="sg-f2v"></span></label><input type="range" id="sg-f2" min="0" max="1000" step="1"></div>
+   <div class="control"><label>Steepness (Butterworth order)</label><div class="pillrow" id="sg-orders"><button class="pill" data-o="2">12 dB/octave</button><button class="pill" data-o="4">24</button><button class="pill" data-o="8">48</button><button class="pill" data-o="16">96 (almost ideal)</button></div></div>
+   <div class="control"><label class="sg-check" style="justify-content:flex-start"><input type="checkbox" id="sg-vr"> Vocal remover: play L − R instead of the stereo mix</label><div class="small">Not a frequency filter: it cancels whatever is panned to the center (usually the singer, the bass and the kick drum). Needs a stereo file.</div></div>
+  </div>
+  <div>
+   <div class="control"><label for="sg-vol">Volume <span id="sg-volv" class="value">40%</span></label><input type="range" id="sg-vol" min="0" max="100" step="1" value="40"></div>
+   <div class="audio"><button id="sg-play" class="play">▶ Play</button><button id="sg-ab" class="stop" title="Compare with and without the filter">Filter: ON</button><span id="sg-status" class="status" aria-live="polite">Ready</span></div>
+   <div class="control"><label for="sg-pos">Position <span id="sg-posv" class="value">0:00</span></label><input type="range" id="sg-pos" min="0" max="1000" step="1" value="0"></div>
+   <div class="control"><label>Try these</label><div class="pillrow" id="sg-presets"></div><div class="hint" id="sg-pdesc">Pick a preset, press Play, and switch the filter OFF and ON to compare.</div></div>
+  </div>
+ </div>
+ <div class="vizbox viz"><h3>Spectrum: which part belongs to which instrument?</h3><div class="small" id="sg-spec-sub"></div>
+  <canvas id="sg-spec" style="height:420px" aria-label="Spectrum of the music, filter response and output spectrum"></canvas>
+  <div class="legend" id="sg-leg"></div>
+  <label class="sg-check" id="sg-stemsw" style="justify-content:flex-start;font-size:13px;margin-top:8px"><input type="checkbox" id="sg-stems" checked> show each instrument's spectrum (demo band)</label></div>
+ <div class="question"><strong>THINK → LISTEN → EXPLAIN · 1</strong><p>Load "Bass + kick only". Now try to keep only the kick drum and remove the bass, using any lowpass or highpass. Why is it impossible?</p><details><summary>Reveal explanation</summary><p>Look at the colored bars under the spectrum: the kick drum (a sine sweeping from about 125 Hz down to 45 Hz) and the bass (notes from 44 to 131 Hz, plus harmonics up to a few hundred Hz) occupy the same frequencies. A filter can only scale each frequency; it cannot tell which instrument produced it. Any cutoff that removes the bass also removes most of the kick. Separating them needs other information, such as timing (the kick is very short) or stereo position.</p></details></div>
+ <div class="question"><strong>THINK → LISTEN → EXPLAIN · 2</strong><p>In the demo band, compare the spectrum of the bass with that of the hi-hat. Why does one look like a comb of sharp peaks and the other like a smooth hill?</p><details><summary>Reveal explanation</summary><p>The bass plays notes: each note is (nearly) periodic, so by the Fourier series its spectrum is made of harmonics at f<sub>0</sub>, 2f<sub>0</sub>, 3f<sub>0</sub>, … That is the comb. The hi-hat is filtered noise, which is not periodic, so its energy is spread continuously over a wide band (about 5–16 kHz). That is why a highpass at 5 kHz keeps the hi-hat cleanly: nothing else in the demo reaches that high.</p></details></div>
+ <div class="question"><strong>THINK → LISTEN → EXPLAIN · 3</strong><p>Upload a song with a male singer and choose "Telephone voice (300–3400 Hz)". The fundamental of a male voice (about 100–150 Hz) is removed, yet you still hear the correct pitch. Why?</p><details><summary>Reveal explanation</summary><p>The harmonics 2f<sub>0</sub>, 3f<sub>0</sub>, 4f<sub>0</sub>, … are still there, and they are spaced exactly f<sub>0</sub> apart. The ear infers the pitch from that spacing (the "missing fundamental"). Telephones have used this band for a century: the voice sounds thin, but its pitch and words survive.</p></details></div>
+ <div class="question"><strong>THINK → LISTEN → EXPLAIN · 4</strong><p>Turn on the vocal remover with the demo band, then with your own song. Which instruments disappear? Could any lowpass, highpass, bandpass or band-stop filter do the same?</p><details><summary>Reveal explanation</summary><p>L − R cancels every source that is identical in both channels, that is, panned to the center. In the demo band the bass, kick and lead are centered and vanish, while the chords (panned left) and the hi-hat (panned right) remain. In most songs the singer, bass and kick are centered. No single filter H(f) can do this, because the voice shares its frequencies with the guitars and keyboards; L − R uses where a sound is (its stereo position), not its frequency.</p></details></div>
+</section>
+<footer>Standalone interactive teaching demo · Audio uses your browser's Web Audio API · A brief fade-in/out prevents clicks caused by starting or stopping playback.</footer>
 </main>
 <script>
 // Safe expression parser (no eval), shared with the FS Properties page; used for the custom FM message m(t).
@@ -95,7 +128,7 @@ function parse(src,{vars,allowX,dt}){const toks=tokenize(String(src));if(!toks.l
  const $=id=>document.getElementById(id);
  const state={exp:'mix',f0:220,a:0.5,N:5,fc:440,fm:5,depth:0.7,cf:440,mf:6,beta:3,fmMode:'sine',mexpr:'100*sign(sin(2*pi*2*t))',volume:.25,inst:'oboe',L:100,op:'none'};
  let ctx=null,source=null,gain=null,currentBuffer=null,playing=false,revision=0;
- const tabs=[...document.querySelectorAll('.tab')];
+ const tabs=[...document.querySelectorAll('.tab[data-exp]')];
  const descriptions={
   mix:{title:'Experiment 1: Harmonic mixing',subtitle:'A fundamental tone and its third harmonic have the same fundamental period, but changing the third-harmonic amplitude changes the sound.',question:'Set a = 0, then a = 1. Does the fundamental frequency or period change? Why does the sound change?',answer:'The frequency components are f₀ and 3f₀. The fundamental period remains T₀ = 1/f₀. The relative harmonic amplitudes change the waveform and its timbre (sound quality), even though the fundamental pitch is unchanged.'},
   square:{title:'Experiment 2: Square-wave synthesis',subtitle:'Start with one sine wave, then add the odd harmonics of a square wave. Compare the spectrum, waveform, and brightness of the sound.',question:'Compare N = 1, 3, 9, and 51. Which frequencies appear? Why does increasing N make the sound buzzier?',answer:'Only odd harmonics are present. Their amplitudes are 4/(πk) for odd k ≤ N. Adding high-frequency harmonics makes the sound brighter and the waveform approach a square wave. Near its jumps, finite partial sums exhibit Gibbs oscillations.'},
@@ -221,4 +254,186 @@ function parse(src,{vars,allowX,dt}){const toks=tokenize(String(src));if(!toks.l
  tabs.forEach(b=>b.addEventListener('click',()=>showExp(b.dataset.exp)));window.addEventListener('resize',()=>{plotTime();plotSpectrum()});document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});showExp(location.hash==='#instrument'?'inst':'mix');
 })();
 </script>
+<script>
+// ===== Experiment 6: Filter a song (self-contained; shares only the page's CSS) =====
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const S={type:'off',f1:250,f2:2500,order:8,vr:false,bypass:false,vol:.4,source:'demo',name:'',stems:true,preset:null};
+let actx=null,buf=null,avg=null,stemInfo=null,src=null,G=null,playing=false,startAt=0,offset=0,raf=0,seeking=false,built=false,resp=null;
+const STEMS=[{k:'kick',name:'Kick drum',c:'#7c3aed'},{k:'bass',name:'Bass',c:'#c2410c'},{k:'keys',name:'Chords (keys)',c:'#0f8a6a'},{k:'lead',name:'Lead melody',c:'#d97706'},{k:'hat',name:'Hi-hat',c:'#2563eb'}];
+// typical ranges for real music: [name, color, strong band, weaker band (harmonics or noise)]
+const RANGES=[['Kick drum','#7c3aed',[40,120],[2000,5000]],['Bass guitar','#c2410c',[41,250],[250,800]],['Snare drum','#be185d',[150,300],[2000,8000]],['Guitar, piano','#0f8a6a',[80,1200],[1200,5000]],['Voice','#d97706',[85,1100],[1100,8000]],['Cymbals, hi-hat','#2563eb',[5000,16000],[2500,5000]]];
+
+// ---------- FFT and average spectrum ----------
+function fft(re,im){const n=re.length;for(let i=1,j=0;i<n;i++){let bit=n>>1;for(;j&bit;bit>>=1)j^=bit;j^=bit;if(i<j){let t=re[i];re[i]=re[j];re[j]=t;t=im[i];im[i]=im[j];im[j]=t}}
+ for(let len=2;len<=n;len<<=1){const h=len>>1,ang=-2*Math.PI/len;for(let k=0;k<h;k++){const cr=Math.cos(ang*k),ci=Math.sin(ang*k);for(let i=k;i<n;i+=len){const b=i+h,tr=re[b]*cr-im[b]*ci,ti=re[b]*ci+im[b]*cr;re[b]=re[i]-tr;im[b]=im[i]-ti;re[i]+=tr;im[i]+=ti}}}}
+const NF=8192,WIN=(()=>{const w=new Float64Array(NF);for(let n=0;n<NF;n++)w[n]=.42-.5*Math.cos(2*Math.PI*n/NF)+.08*Math.cos(4*Math.PI*n/NF);return w})();
+// Blackman window and |X|/N scaling, the same as the browser's AnalyserNode, so the live output is on the same dB scale
+function avgSpectrum(x){const H=NF/2,P=new Float64Array(H),re=new Float64Array(NF),im=new Float64Array(NF);const total=Math.max(1,Math.floor((x.length-NF)/H)+1),F=Math.min(total,240);
+ for(let f=0;f<F;f++){const st=F>1?Math.round(f*Math.max(0,x.length-NF)/(F-1)):0;re.fill(0);im.fill(0);for(let n=0;n<NF&&st+n<x.length;n++)re[n]=x[st+n]*WIN[n];fft(re,im);for(let k=0;k<H;k++)P[k]+=(re[k]*re[k]+im[k]*im[k])/(NF*NF)}
+ const out=new Float32Array(H);for(let k=0;k<H;k++)out[k]=10*Math.log10(P[k]/F+1e-20);return out}
+function occupied(db,sr){let mx=-1e9;const k0=Math.ceil(20*NF/sr);for(let k=k0;k<db.length;k++)mx=Math.max(mx,db[k]);let lo=null,hi=null;for(let k=k0;k<db.length;k++)if(db[k]>mx-24){if(lo===null)lo=k;hi=k}return[lo*sr/NF,hi*sr/NF]}
+
+// ---------- demo band: 4 bars at 120 bpm, every instrument rendered separately ----------
+function makeDemo(sr){const T=8,L=Math.round(T*sr),beat=.5,mk=()=>new Float32Array(L),st={kick:mk(),bass:mk(),keys:mk(),lead:mk(),hat:mk()};
+ const add=(arr,t0,dur,f)=>{const i0=Math.round(t0*sr),n=Math.min(L-i0,Math.round(dur*sr));for(let i=0;i<n;i++){const t=i/sr;arr[i0+i]+=f(t,dur)*Math.min(1,(dur-t)/.03)}}; // short fade-out at the end of every note avoids clicks
+ const roots=[55,43.65,65.41,49],chords=[[220,261.63,329.63],[174.61,220,261.63],[261.63,329.63,392],[196,246.94,293.66]];
+ const mel=[[[880,1],[1046.5,.5],[987.77,.5],[880,1],[1318.5,1]],[[1396.9,1.5],[1318.5,.5],[1046.5,1],[880,1]],[[1046.5,1],[1174.7,.5],[1318.5,.5],[1568,1],[1318.5,1]],[[1174.7,1],[987.77,1],[783.99,1],[987.77,1]]];
+ let seed=12345;const rnd=()=>{seed=(seed*1103515245+12345)&0x7fffffff;return seed/0x7fffffff*2-1};
+ for(let bar=0;bar<4;bar++){const tb=bar*2;
+  for(const b of [0,2])add(st.kick,tb+b*beat,.45,t=>Math.sin(2*Math.PI*(45*t+80*.03*(1-Math.exp(-t/.03))))*Math.exp(-t/.16));
+  [1,1,2,1].forEach((m,b)=>{const f=roots[bar]*m;add(st.bass,tb+b*beat,.46,t=>{const e=Math.min(1,t/.006)*Math.exp(-t/.45);return e*(Math.sin(2*Math.PI*f*t)+.5*Math.sin(4*Math.PI*f*t)+.25*Math.sin(6*Math.PI*f*t))})});
+  for(const b of [1,3])for(const f of chords[bar])add(st.keys,tb+b*beat,.5,t=>{const e=Math.min(1,t/.003)*Math.exp(-t/.3);let s=0;for(let k=1;k<=6;k++)s+=Math.sin(2*Math.PI*k*f*t)/k**1.4;return e*s});
+  let tm=tb;for(const [f,d] of mel[bar]){const dur=d*beat;add(st.lead,tm,dur,(t,D)=>{const e=Math.min(1,t/.02)*Math.min(1,(D-t)/.04),ph=2*Math.PI*f*t-f*.005/5*Math.cos(2*Math.PI*5*t);return e*(Math.sin(ph)+.25*Math.sin(2*ph)+.08*Math.sin(3*ph))});tm+=dur}
+  for(let e=0;e<8;e++)add(st.hat,tb+e*beat/2,.12,t=>rnd()*Math.exp(-t/(e%2?.035:.02))*(e%2?1:.6))}
+ // highpass the hi-hat noise (three one-pole sections at 6 kHz)
+ const a=1/(1+2*Math.PI*6000/sr);for(let pass=0;pass<3;pass++){let px=0,py=0;for(let i=0;i<L;i++){const x=st.hat[i];py=a*(py+x-px);px=x;st.hat[i]=py}}
+ const gains={kick:.9,bass:.45,keys:.2,lead:.26,hat:.9},pan={kick:[1,1],bass:[1,1],lead:[1,1],keys:[1,.35],hat:[.35,1]};
+ const Lc=mk(),Rc=mk();for(const k in st){const g=gains[k];for(let i=0;i<L;i++){const v=st[k][i]*g;st[k][i]=v;Lc[i]+=v*pan[k][0];Rc[i]+=v*pan[k][1]}}
+ let pk=1e-9;for(let i=0;i<L;i++)pk=Math.max(pk,Math.abs(Lc[i]),Math.abs(Rc[i]));const sc=.85/pk;for(let i=0;i<L;i++){Lc[i]*=sc;Rc[i]*=sc}
+ const mono={};for(const k in st){const w=(pan[k][0]+pan[k][1])/2*sc;mono[k]=st[k].map(v=>v*w)}
+ return{L:Lc,R:Rc,mono}}
+function newBuffer(ch,sr){try{return new AudioBuffer({length:ch[0].length,numberOfChannels:ch.length,sampleRate:sr})}catch(e){return ensureCtx().createBuffer(ch.length,ch[0].length,sr)}}
+function loadDemo(){const sr=44100,d=makeDemo(sr);stop();buf=newBuffer([d.L,d.R],sr);buf.copyToChannel(d.L,0);buf.copyToChannel(d.R,1);
+ const mix=d.L.map((v,i)=>(v+d.R[i])/2);avg=avgSpectrum(mix);stemInfo=STEMS.map(s=>{const db=avgSpectrum(d.mono[s.k]);return{...s,db,band:occupied(db,sr)}});
+ S.source='demo';S.name='Demo band';offset=0;$('sg-demo').classList.add('selected');$('sg-upl').classList.remove('selected');
+ $('sg-src').innerHTML='An 8-second loop, synthesized in your browser: kick drum, bass, chords, lead melody and hi-hat. Each instrument was rendered separately, so its spectrum below is exact.';
+ resetFilterFor('demo');refresh()}
+async function loadFile(file){if(!file)return;stop();$('sg-status').textContent='Decoding '+file.name+' …';
+ try{const ab=await file.arrayBuffer();ensureCtx();const b=await new Promise((res,rej)=>{const p=actx.decodeAudioData(ab,res,rej);if(p&&p.then)p.then(res,rej)});
+  buf=b;$('sg-status').textContent='Computing the spectrum …';await new Promise(r=>setTimeout(r,30));
+  const L=b.getChannelData(0),R=b.numberOfChannels>1?b.getChannelData(1):L,mix=new Float32Array(L.length);for(let i=0;i<L.length;i++)mix[i]=(L[i]+R[i])/2;
+  avg=avgSpectrum(mix);stemInfo=null;S.source='file';S.name=file.name;offset=0;$('sg-upl').classList.add('selected');$('sg-demo').classList.remove('selected');
+  $('sg-src').innerHTML=`<b>${file.name.replace(/[<>&]/g,'')}</b> · ${fmtT(b.duration)} · ${b.numberOfChannels>1?'stereo':'mono'} · ${b.sampleRate} Hz. The file stays on your computer; nothing is uploaded.${b.numberOfChannels>1?'':' (The vocal remover needs a stereo file.)'}`;
+  $('sg-status').textContent='Ready';resetFilterFor('file');refresh()}
+ catch(e){$('sg-status').textContent='Could not decode this file. Try an MP3, WAV, M4A or OGG file.'}}
+
+// ---------- filter presets ----------
+const PRESETS={demo:[
+  ['Bass + kick only',{type:'lp',f1:150,order:8,vr:false},'Lowpass at 150 Hz keeps only the bottom of the spectrum.'],
+  ['Remove bass + kick',{type:'hp',f1:180,order:8,vr:false},'Highpass at 180 Hz removes the bass and kick; the chords and melody stay.'],
+  ['Chords + melody only',{type:'bp',f1:160,f2:4000,order:8,vr:false},'Bandpass 160 Hz – 4 kHz: no bass, no kick, no hi-hat.'],
+  ['Remove the melody',{type:'bs',f1:700,f2:4200,order:16,vr:false},'Band-stop 0.7–4.2 kHz removes the melody, but the chords lose their upper harmonics and sound duller: their spectra overlap.'],
+  ['Hi-hat only',{type:'hp',f1:5000,order:8,vr:false},'Highpass at 5 kHz: only the hi-hat reaches this high.'],
+  ['Vocal remover',{type:'off',vr:true},'L − R: the centered bass, kick and lead cancel; the chords (left) and hi-hat (right) remain.']],
+ file:[
+  ['Bass only',{type:'lp',f1:150,order:8,vr:false},'Lowpass at 150 Hz: bass and kick drum.'],
+  ['No bass',{type:'hp',f1:250,order:8,vr:false},'Highpass at 250 Hz: the song loses its "weight".'],
+  ['Telephone voice',{type:'bp',f1:300,f2:3400,order:8,vr:false},'Bandpass 300–3400 Hz, the band of a classic telephone line.'],
+  ['Through a wall',{type:'lp',f1:400,order:4,vr:false},'Lowpass at 400 Hz: walls absorb high frequencies more than low ones.'],
+  ['Cymbals only',{type:'hp',f1:6000,order:8,vr:false},'Highpass at 6 kHz: cymbals, hi-hat and the "s" sounds of the voice.'],
+  ['Remove the voice band',{type:'bs',f1:300,f2:3400,order:8,vr:false},'Band-stop 300–3400 Hz weakens the voice, but also every other instrument in that band.'],
+  ['Vocal remover',{type:'off',vr:true},'L − R cancels everything panned to the center: usually the singer, bass and kick.']]};
+function resetFilterFor(src){Object.assign(S,{type:'off',vr:false,bypass:false,preset:null});$('sg-pdesc').textContent='Pick a preset, press Play, and switch the filter OFF and ON to compare.';
+ $('sg-presets').innerHTML=PRESETS[src].map(([n],i)=>`<button class="pill" data-sp="${i}">${n}</button>`).join('');
+ document.querySelectorAll('[data-sp]').forEach(b=>b.addEventListener('click',()=>{const [n,p,d]=PRESETS[S.source][+b.dataset.sp];Object.assign(S,{f1:S.f1,f2:S.f2},p,{bypass:false,preset:+b.dataset.sp});$('sg-pdesc').textContent=d;rebuild();refresh()}))}
+
+// ---------- audio graph ----------
+function ensureCtx(){if(!actx)actx=new (window.AudioContext||window.webkitAudioContext)();return actx}
+const butterQ=n=>Array.from({length:n/2},(_,k)=>1/(2*Math.cos((2*k+1)*Math.PI/(2*n))));
+function chain(c,type,f,n,list){const qs=butterQ(n),nodes=qs.map(q=>{const b=c.createBiquadFilter();b.type=type;b.frequency.value=f;b.Q.value=q;return b});for(let i=1;i<nodes.length;i++)nodes[i-1].connect(nodes[i]);list.push(...nodes);return{first:nodes[0],last:nodes[nodes.length-1],nodes}}
+function filterActive(){return S.type!=='off'&&!S.bypass}
+function buildGraph(){const c=ensureCtx();teardown();const all=[],f1=[],f2=[];
+ const head=c.createGain(),an=c.createAnalyser(),out=c.createGain();an.fftSize=NF;an.smoothingTimeConstant=.82;out.gain.value=S.vol;an.connect(out);out.connect(c.destination);all.push(head,an,out);
+ let pre=head;if(S.vr&&!S.bypass){const sp=c.createChannelSplitter(2),gl=c.createGain(),gr=c.createGain(),sum=c.createGain();gr.gain.value=-1;sum.channelCount=1;sum.channelCountMode='explicit';head.connect(sp);sp.connect(gl,0);sp.connect(gr,1);gl.connect(sum);gr.connect(sum);pre=sum;all.push(sp,gl,gr,sum)}
+ if(!filterActive())pre.connect(an);
+ else if(S.type==='lp'||S.type==='hp'){const ch=chain(c,S.type==='lp'?'lowpass':'highpass',S.f1,S.order,all);f1.push(...ch.nodes);pre.connect(ch.first);ch.last.connect(an)}
+ else if(S.type==='bp'){const a=chain(c,'highpass',S.f1,S.order,all),b=chain(c,'lowpass',S.f2,S.order,all);f1.push(...a.nodes);f2.push(...b.nodes);pre.connect(a.first);a.last.connect(b.first);b.last.connect(an)}
+ else{const a=chain(c,'lowpass',S.f1,S.order,all),b=chain(c,'highpass',S.f2,S.order,all);f1.push(...a.nodes);f2.push(...b.nodes);pre.connect(a.first);pre.connect(b.first);a.last.connect(an);b.last.connect(an)}
+ G={head,an,out,all,f1,f2,key:graphKey()}}
+const graphKey=()=>[S.type,S.order,S.vr,S.bypass].join('|');
+function teardown(){if(!G)return;for(const n of G.all){try{n.disconnect()}catch(e){}}G=null}
+function rebuild(){if(!playing)return;if(G&&G.key===graphKey()){const t=actx.currentTime;G.f1.forEach(b=>b.frequency.setTargetAtTime(S.f1,t,.015));G.f2.forEach(b=>b.frequency.setTargetAtTime(S.f2,t,.015));return}
+ buildGraph();try{src.disconnect()}catch(e){}src.connect(G.head)}
+function play(){if(!buf)return;const c=ensureCtx();c.resume();buildGraph();src=c.createBufferSource();src.buffer=buf;src.loop=true;src.connect(G.head);const off=offset%buf.duration;src.start(0,off);startAt=c.currentTime-off;playing=true;$('sg-play').textContent='❚❚ Pause';$('sg-status').textContent='Playing '+(S.source==='demo'?'the demo band (looping)':S.name);tick()}
+function stop(){if(src){try{src.stop()}catch(e){}try{src.disconnect()}catch(e){}src=null}if(playing)offset=curTime();playing=false;teardown();cancelAnimationFrame(raf);raf=0;$('sg-play').textContent='▶ Play';if($('sg-status').textContent.startsWith('Playing'))$('sg-status').textContent='Paused';if(built)draw()}
+const curTime=()=>!buf?0:playing?(actx.currentTime-startAt)%buf.duration:offset;
+const fmtT=t=>`${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+function tick(){if(!playing)return;if(!seeking){const t=curTime();$('sg-pos').value=Math.round(1000*t/buf.duration);$('sg-posv').textContent=`${fmtT(t)} / ${fmtT(buf.duration)}`}draw();raf=requestAnimationFrame(tick)}
+
+// ---------- frequency response (from the same biquads, built in an offline context) ----------
+let rctx=null;
+function computeResp(fr){if(!filterActive()){resp=null;return}
+ try{if(!rctx)rctx=new (window.OfflineAudioContext||window.webkitOfflineAudioContext)(1,128,48000)}catch(e){resp=null;return}
+ const F=new Float32Array(fr),mag=new Float32Array(fr.length),ph=new Float32Array(fr.length);
+ const chainResp=(type,f)=>{const re=new Float64Array(fr.length).fill(1),im=new Float64Array(fr.length);for(const q of butterQ(S.order)){const b=rctx.createBiquadFilter();b.type=type;b.frequency.value=f;b.Q.value=q;b.getFrequencyResponse(F,mag,ph);for(let i=0;i<fr.length;i++){const cr=mag[i]*Math.cos(ph[i]),ci=mag[i]*Math.sin(ph[i]),r=re[i]*cr-im[i]*ci;im[i]=re[i]*ci+im[i]*cr;re[i]=r}}return[re,im]};
+ let re,im;if(S.type==='lp'||S.type==='hp')[re,im]=chainResp(S.type==='lp'?'lowpass':'highpass',S.f1);
+ else if(S.type==='bp'){const [a,b]=chainResp('highpass',S.f1),[c,d]=chainResp('lowpass',S.f2);re=a.map((v,i)=>v*c[i]-b[i]*d[i]);im=a.map((v,i)=>v*d[i]+b[i]*c[i])}
+ else{const [a,b]=chainResp('lowpass',S.f1),[c,d]=chainResp('highpass',S.f2);re=a.map((v,i)=>v+c[i]);im=b.map((v,i)=>v+d[i])}
+ resp=Array.from(re,(v,i)=>20*Math.log10(Math.hypot(v,im[i])+1e-12))}
+
+// ---------- plot ----------
+function draw(){if(!buf||!avg)return;const c=$('sg-spec'),r=c.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);c.width=Math.round(r.width*dpr);c.height=Math.round(r.height*dpr);const p=c.getContext('2d');p.setTransform(dpr,0,0,dpr,0,0);const w=r.width,h=r.height;p.clearRect(0,0,w,h);
+ const sr=buf.sampleRate,fmin=20,fmax=Math.min(20000,sr/2),lmin=Math.log10(fmin),lmax=Math.log10(fmax);
+ const demo=S.source==='demo',rows=demo?STEMS.length:RANGES.length,rowH=17,stripH=rows*rowH+8,pl=50,pr=w-64,pt=10,pb=h-stripH-30;
+ const X=f=>pl+(Math.log10(f)-lmin)/(lmax-lmin)*(pr-pl);const fOf=x=>10**(lmin+(x-pl)/(pr-pl)*(lmax-lmin));
+ let mx=-200;for(let k=1;k<avg.length;k++){const f=k*sr/NF;if(f>=fmin&&f<=fmax)mx=Math.max(mx,avg[k])}const yTop=Math.ceil((mx+6)/10)*10,yBot=yTop-90,Y=db=>pt+(yTop-db)/(yTop-yBot)*(pb-pt);
+ // grid
+ p.font='11px system-ui';p.lineWidth=1;for(let d=yTop;d>=yBot;d-=10){p.strokeStyle='#e8eef4';p.beginPath();p.moveTo(pl,Y(d));p.lineTo(pr,Y(d));p.stroke();p.fillStyle='#607687';p.textAlign='right';p.fillText(String(d).replace('-','−'),pl-5,Y(d)+4)}
+ const xt=[20,50,100,200,500,1000,2000,5000,10000,20000].filter(f=>f<=fmax);for(const f of xt){p.strokeStyle='#e8eef4';p.beginPath();p.moveTo(X(f),pt);p.lineTo(X(f),pb);p.stroke();p.fillStyle='#607687';p.textAlign='center';p.fillText(f>=1000?f/1000+'k':String(f),X(f),pb+14)}
+ p.fillText('frequency (Hz)',(pl+pr)/2,pb+27);p.save();p.translate(12,(pt+pb)/2);p.rotate(-Math.PI/2);p.fillText('level (dB)',0,0);p.restore();
+ if(filterActive()){p.textAlign='left';for(let g=0;g>=-60;g-=20){p.fillStyle='#13283f';p.fillText((g?String(g).replace('-','−'):'0')+' dB',pr+4,Y(yTop+g)+4)}p.save();p.translate(w-8,(pt+pb)/2);p.rotate(Math.PI/2);p.textAlign='center';p.fillText('filter gain',0,0);p.restore()}
+ // per-pixel max of a spectrum given in bins
+ const cols=Math.max(2,Math.floor(pr-pl)),colOf=k=>Math.floor(X(k*sr/NF)-pl);
+ const pix=db=>{const out=new Float32Array(cols).fill(-Infinity);for(let k=1;k<db.length;k++){const f=k*sr/NF;if(f<fmin||f>fmax)continue;const cI=colOf(k);if(cI>=0&&cI<cols&&db[k]>out[cI])out[cI]=db[k]}
+  let last=-Infinity;for(let i=0;i<cols;i++){if(out[i]===-Infinity)out[i]=last;else last=out[i]}let nxt=-Infinity;for(let i=cols-1;i>=0;i--){if(out[i]===-Infinity)out[i]=nxt;else nxt=out[i]}return out};
+ const line=(vals,color,width,fill)=>{p.save();p.beginPath();let st=false;for(let i=0;i<cols;i++){const v=Math.max(vals[i],yBot);if(!isFinite(v))continue;const x=pl+i,y=Y(v);if(!st){p.moveTo(x,fill?pb:y);if(fill)p.lineTo(x,y);st=true}else p.lineTo(x,y)}
+  if(fill){p.lineTo(pr,pb);p.closePath();p.fillStyle=fill;p.fill()}else{p.strokeStyle=color;p.lineWidth=width;p.stroke()}p.restore()};
+ p.save();p.beginPath();p.rect(pl,pt,pr-pl,pb-pt);p.clip();
+ const A=pix(avg);line(A,null,0,'#dbe3ec');line(A,'#94a3b8',1.2);
+ if(demo&&S.stems&&stemInfo)for(const s of stemInfo)line(pix(s.db),s.c,1.4);
+ if(filterActive()){const fr=[];for(let i=0;i<=300;i++)fr.push(fmin*(fmax/fmin)**(i/300));computeResp(fr);if(resp){p.save();p.setLineDash([6,4]);p.strokeStyle='#13283f';p.lineWidth=2;p.beginPath();fr.forEach((f,i)=>{const y=Y(yTop+Math.max(resp[i],-95));i?p.lineTo(X(f),y):p.moveTo(X(f),y)});p.stroke();p.restore()}}
+ if(playing&&G){const d=new Float32Array(G.an.frequencyBinCount);G.an.getFloatFrequencyData(d);const scale=actx.sampleRate/NF;  const out=new Float32Array(cols).fill(-Infinity);for(let k=1;k<d.length;k++){const f=k*scale;if(f<fmin||f>fmax)continue;const cI=Math.floor(X(f)-pl);if(cI>=0&&cI<cols&&d[k]>out[cI])out[cI]=d[k]}let last=-Infinity;for(let i=0;i<cols;i++){if(out[i]===-Infinity)out[i]=last;else last=out[i]}
+  line(out,'#1467a8',1.8)}
+ p.restore();
+ // instrument strip
+ const sy=pb+36;p.font='11.5px system-ui';
+ const list=demo?(stemInfo||[]).map(s=>[s.name,s.c,s.band,null]):RANGES;
+ const bars=(fn)=>list.forEach(([name,col,strong,weak],i)=>fn(name,col,strong,weak,sy+i*rowH));
+ bars((name,col,strong,weak,y)=>{const bar=(b,alpha)=>{if(!b)return;const x0=X(Math.max(fmin,b[0])),x1=X(Math.min(fmax,b[1]));if(x1<=x0)return;p.globalAlpha=alpha;p.fillStyle=col;p.fillRect(x0,y,x1-x0,11);p.globalAlpha=1};bar(weak,.28);bar(strong,.85)});
+ // fade the parts of the strip that the filter removes (gain below -20 dB)
+ if(filterActive()&&resp){const fr=[];for(let i=0;i<=300;i++)fr.push(fmin*(fmax/fmin)**(i/300));p.fillStyle='rgba(255,255,255,.72)';for(let i=0;i<300;i++){if((resp[i]+resp[i+1])/2<-20){const x0=X(fr[i]),x1=X(fr[i+1]);p.fillRect(x0,sy-3,x1-x0+.5,rows*rowH)}}}
+ // labels next to the strong bar (drawn last so they stay readable): to its left if there is room, otherwise to its right
+ bars((name,col,strong,weak,y)=>{const x0=X(Math.max(fmin,strong[0])),x1=X(Math.min(fmax,strong[1])),tw=p.measureText(name).width;p.fillStyle='#344a60';
+  if(x0-8-tw>=4){p.textAlign='right';p.fillText(name,x0-6,y+9.5)}else{const xe=weak&&weak[0]>=strong[1]?X(Math.min(fmax,weak[1])):x1;p.textAlign='left';p.fillText(name,Math.min(xe+6,w-tw-4),y+9.5)}});
+ if(S.vr&&!S.bypass){p.fillStyle='#795311';p.textAlign='left';p.fillText('Vocal remover on: the strip does not show which centered sources were cancelled.',pl,h-4)}
+ $('sg-leg').innerHTML=`<span style="margin-right:14px"><span class="dot gray"></span>average spectrum of the music</span>`+(playing?`<span style="margin-right:14px"><span class="dot" style="background:#1467a8"></span>live output (after the filter)</span>`:'<span style="margin-right:14px;color:#8a9aa8">press Play to see the live output</span>')+(filterActive()?'<span style="margin-right:14px">- - - filter response (right axis)</span>':'')+(demo&&S.stems?STEMS.map(s=>`<span style="margin-right:12px"><span class="dot" style="background:${s.c}"></span>${s.name}</span>`).join(''):'');
+ $('sg-stemsw').classList.toggle('hidden',!demo);$('sg-spec-sub').textContent=demo?'Gray: the whole mix. Colored: each instrument alone. The bars below show where each instrument has most of its energy (within 24 dB of its peak). Faded bars are removed by the filter.':'Gray: the average spectrum of your file. The bars below show typical frequency ranges (dark: fundamentals or main energy; light: harmonics, attack or noise). Real instruments overlap, so a filter removes all of them in its stopband.'}
+
+// ---------- controls ----------
+const F0=20,F1=20000,toF=v=>Math.round(F0*(F1/F0)**(v/1000)),toV=f=>Math.round(1000*Math.log(f/F0)/Math.log(F1/F0));
+const fHz=f=>f>=1000?(f/1000).toPrecision(f>=10000?3:2).replace(/\.0$/,'')+' kHz':f+' Hz';
+function refresh(){document.querySelectorAll('#sg-types .pill').forEach(b=>b.classList.toggle('selected',b.dataset.t===S.type));document.querySelectorAll('#sg-orders .pill').forEach(b=>b.classList.toggle('selected',+b.dataset.o===S.order));
+ document.querySelectorAll('[data-sp]').forEach(b=>b.classList.toggle('selected',+b.dataset.sp===S.preset));
+ const two=S.type==='bp'||S.type==='bs';$('sg-f1w').classList.toggle('hidden',S.type==='off');$('sg-f2w').classList.toggle('hidden',!two);$('sg-f1lab').textContent=two?'Lower edge':'Cutoff';
+ $('sg-f1').value=toV(S.f1);$('sg-f2').value=toV(S.f2);$('sg-f1v').textContent=fHz(S.f1);$('sg-f2v').textContent=fHz(S.f2);$('sg-vr').checked=S.vr;
+ $('sg-ab').textContent=S.bypass?'Filter: OFF (bypassed)':'Filter: ON';$('sg-ab').disabled=S.type==='off'&&!S.vr;
+ if(buf&&!playing){$('sg-pos').value=Math.round(1000*offset/buf.duration);$('sg-posv').textContent=`${fmtT(offset)} / ${fmtT(buf.duration)}`}
+ if(built)draw()}
+function bind(){
+ $('sg-demo').addEventListener('click',()=>{if(S.source!=='demo')loadDemo()});$('sg-file').addEventListener('change',e=>{loadFile(e.target.files[0]);e.target.value=''});
+ document.querySelectorAll('#sg-types .pill').forEach(b=>b.addEventListener('click',()=>{S.type=b.dataset.t;S.preset=null;S.bypass=false;if(S.type==='bp'||S.type==='bs'){if(S.f2<=S.f1*1.5)S.f2=Math.min(20000,Math.round(S.f1*8))}rebuild();refresh()}));
+ document.querySelectorAll('#sg-orders .pill').forEach(b=>b.addEventListener('click',()=>{S.order=+b.dataset.o;rebuild();refresh()}));
+ $('sg-f1').addEventListener('input',e=>{S.f1=toF(+e.target.value);if((S.type==='bp'||S.type==='bs')&&S.f1>S.f2/1.2)S.f1=Math.round(S.f2/1.2);S.preset=null;rebuild();refresh()});
+ $('sg-f2').addEventListener('input',e=>{S.f2=toF(+e.target.value);if(S.f2<S.f1*1.2)S.f2=Math.round(S.f1*1.2);S.preset=null;rebuild();refresh()});
+ $('sg-vr').addEventListener('change',e=>{S.vr=e.target.checked;S.preset=null;rebuild();refresh()});
+ $('sg-ab').addEventListener('click',()=>{S.bypass=!S.bypass;rebuild();refresh()});
+ $('sg-vol').addEventListener('input',e=>{S.vol=+e.target.value/100;$('sg-volv').textContent=e.target.value+'%';if(G&&actx)G.out.gain.setTargetAtTime(S.vol,actx.currentTime,.02)});
+ $('sg-play').addEventListener('click',()=>playing?stop():play());
+ $('sg-pos').addEventListener('pointerdown',()=>{seeking=true});
+ $('sg-pos').addEventListener('input',e=>{if(!buf)return;const t=+e.target.value/1000*buf.duration;$('sg-posv').textContent=`${fmtT(t)} / ${fmtT(buf.duration)}`});
+ $('sg-pos').addEventListener('change',e=>{seeking=false;if(!buf)return;const t=+e.target.value/1000*buf.duration;if(playing){stop();offset=t;play()}else{offset=t;refresh()}});
+ $('sg-stems').addEventListener('change',e=>{S.stems=e.target.checked;draw()});
+ window.addEventListener('resize',()=>{if(built)draw()});document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()})}
+
+// ---------- tab switching ----------
+const mainPanel=$('main-panel'),songPanel=$('song-panel'),songTab=$('song-tab');
+function showSong(){const st=$('stop');if(st)st.click();document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b===songTab));mainPanel.classList.add('hidden');songPanel.classList.remove('hidden');
+ if(!built){built=true;bind();loadDemo()}else draw()}
+songTab.addEventListener('click',()=>{showSong();history.replaceState(null,'','#song')});
+document.querySelectorAll('.tab[data-exp]').forEach(b=>b.addEventListener('click',()=>{stop();songTab.classList.remove('active');songPanel.classList.add('hidden');mainPanel.classList.remove('hidden')}));
+if(location.hash==='#song')showSong();
+})();
+</script>
+
 </body></html>
